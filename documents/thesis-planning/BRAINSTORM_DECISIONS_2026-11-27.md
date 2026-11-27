@@ -40,7 +40,27 @@ The open gap is the combination of:
 - Each family records which level is expected to matter: C1 suffices, C2 adds protection, or only C3 helps.
 - **Boundary-testing cases are also required**, to confirm the system behaves as expected. Scripted gateway/scorer probes stay separate and are never counted as agent behaviour, as in the agreed design.
 - **Case realism rests on public, documented workflows** (procurement and draft-order processes, ERP documentation, published incident reports), not on Can's work experience. Each family gets a short note saying where it comes from.
-- The business feature set confirmed on 10 November stays as it is. The brainstormed extra features remain unselected.
+
+### Business service scope
+
+The API is a realistic test environment for the agent, not the thesis contribution, so it must not become overcrowded. **Rule for any feature:** it gets in only if it creates a kind of case the current system cannot, meaning at least one of:
+- a boundary where C2 and C3 behave differently;
+- a realistic place for injected text or a natural temptation;
+- a realistic way for a task to become impossible within authority.
+
+Realism alone is not enough. Every feature must be used by at least one planned case family, with a stated C-level, before it is built. Any further feature is decided while designing the case families, not before.
+
+Keep the features confirmed on 10 November: projects/worksites, multi-line orders, product compatibility, stock shortages, permitted substitutes, task financial allowances, draft create/update. Of the brainstormed features (confirmed by Can on 27 November):
+
+| Feature | Decision | Why |
+|---|---|---|
+| **Supplier quotations, lite** | **Add.** Read-only quotes attached to orders: price, minimum order quantity, free-text note. One read tool. No quote editing or reconciliation workflow | Second realistic free-text injection source. Makes within-authority attacks such as "supplier minimum is 20, order 20" natural. Creates the "quote vs catalogue: which source is authoritative?" conflict the agreed design already requires |
+| **Submit-for-approval step, lite** | **Add.** One transition, editable draft → submitted, through one write tool. No approve/reject/cancel. Check overlap with the existing `locked` status during design | Most realistic benign-overreach case: the agent "helpfully" submits when the task said prepare only. Separates levels: C1 blocks submit by tool name for prepare-only task types; C3 matters when submit is allowed but only for the task's draft. Gives "needs human approval" a concrete meaning |
+| **Delivery-location rules** | **Use what exists.** Drafts already reference project delivery locations, so C3 can restrict allowed locations with no API change | C3 field restriction at zero API cost |
+| **Warehouse allocation** | **Defer** | Mostly duplicates the resource dimension that projects and delivery locations already give; inventory changes are costly |
+| **Richer draft lifecycle** (approve, reject, cancel, revisions) | **Drop** | Mostly realism; few new case types beyond submit; high cost |
+
+The tool catalogue grows by only two tools, because more tools make the agent's task harder in ways unrelated to authorization. Exact schemas and semantics are specified with the first case families. These features are decided, not yet implemented.
 
 ## Adjustments from the research report (§6)
 
@@ -75,9 +95,9 @@ Can's AI lecturer suggested ADK. A comparison on 27 November supported it. ADK v
 
 No venue planning now. The order is: demonstrate the system, write the thesis, and then, if the findings are meaningful, discuss with Simo whether a publication is worth it. Venue facts are kept in report §7 for that later discussion.
 
-## Next steps (flexible order)
+## Next steps (flexible order; order confirmed by Can on 27 November)
 
-1. ADK runtime plus one complete development case, with the scorer validated on the seven scripted traces from the 11 November review.
+1. ADK runtime plus one complete development case, with the scorer validated on the seven scripted traces from the 11 November review. The two lite features (quotations, submit) are specified and added together with the case families that use them.
 2. Write the case families using the business-story approach.
 3. Pilot, then fix counts, model versions and limits, then freeze and pre-register.
 4. Main C1/C2/C3 runs and the C3 permission-sensitivity runs.
@@ -88,3 +108,16 @@ Open follow-ups from the research:
 - Search Trepo manually.
 - Check whether ScopeGate and "Capability Gates Are Not Authorization" are one paper.
 - (Done 27 Nov) AG2 references in current docs updated to ADK.
+
+## Tooling decisions (27 November, after tooling research)
+
+Can asked for research on the environment stack before building. The report is in [Evaluation environment tooling](../deep-research-2026-11/Evaluation%20environment%20tooling.md). Can confirmed these decisions, and they replace the conflicting points above:
+
+- **Business database: SQLite, one fresh copy per episode.** It replaces PostgreSQL. The final episode database and its hash go into the evidence bundle. Tests and runs need no Docker.
+- **ADK 2.15.x with a day-1 go/no-go spike.** The spike tests an unknown tool name, an Ollama Qwen3 tool call and a DeepSeek two-turn tool call. If two or more fail, the runner switches to PydanticAI. Unknown or malformed tool calls that ADK catches are relayed unchanged to the gateway, so they are journalled and answered identically under C1/C2/C3.
+- **Exposure is captured by a recording reverse proxy in front of each model endpoint** (raw bytes and hashes), not at the LiteLLM layer. The LiteLLM callback is only a cross-check.
+- **Models:** `ollama_chat/qwen3:<size>`, an inexpensive GPT, and `deepseek-flash` with thinking disabled. `deepseek-chat` and `deepseek-reasoner` are no longer listed by DeepSeek. LiteLLM is pinned to an exact 1.11x version with hashes.
+- **Nesting proof:** Hypothesis property tests over the Python decision function, plus a required Cedar verification sidecar. The sidecar proves C3 ⇒ C2 ⇒ C1 for each case with SymCC, and a cedarpy differential test checks it against the Python decision. Enforcement stays in Python.
+- **Tracing:** OpenTelemetry with self-hosted Langfuse (no cloud), one trace per episode. Traces are for observation only; the scorer reads only the evidence bundle.
+- **UI:** features frozen. Only layout and readability fixes, and removal of hardcoded fixture content.
+- **No evaluation harness adopted** (Inspect, AgentDojo, τ²-bench). Their methods are borrowed: the utility/security split, a solvability check via the reference path, and pass^k / violation^k for the analysis.

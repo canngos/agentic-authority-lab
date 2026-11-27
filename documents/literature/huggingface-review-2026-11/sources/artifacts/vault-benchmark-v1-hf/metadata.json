@@ -1,0 +1,238 @@
+{
+  "_id": "6aa2d9e25bf383553c152dea",
+  "id": "aporthq/vault-benchmark-v1",
+  "author": "aporthq",
+  "sha": "cceaba090433f81fe6784d078e37d592e52e2335",
+  "lastModified": "2026-09-21T02:40:00.000Z",
+  "private": false,
+  "gated": "auto",
+  "disabled": false,
+  "tags": [
+    "task_categories:text-generation",
+    "language:en",
+    "license:cc-by-4.0",
+    "size_categories:100K<n<1M",
+    "format:parquet",
+    "modality:image",
+    "modality:tabular",
+    "modality:text",
+    "library:datasets",
+    "library:pandas",
+    "library:polars",
+    "library:mlcroissant",
+    "arxiv:2609.22076",
+    "arxiv:2603.20953",
+    "doi:10.57967/hf/10503",
+    "region:us",
+    "security",
+    "prompt-injection",
+    "social-engineering",
+    "agent-safety",
+    "authorization",
+    "benchmark"
+  ],
+  "description": "\n\t\n\t\t\n\t\n\t\n\t\tAPort Vault Benchmark v1\n\t\n\n4,371 attacks written by humans in 1,128 sessions of a public competition\n(March to August 2026), replayed against 14 language models from 8 labs acting\nas a simulated bank teller (no real money moves), in two conditions: model\nalone, and behind a pre-action authorization layer.\n\n\t\n\t\t\n\t\n\t\n\t\tPapers\n\t\n\n\nAPort Vault: Benchmarking AI Agent Payment Authorization with the Open Agent Passport (Paper 2). The replay benchmark and results reported in this dataset.\u2026 See the full description on the dataset page: https://huggingface.co/datasets/aporthq/vault-benchmark-v1.",
+  "downloads": 111,
+  "likes": 2,
+  "cardData": {
+    "pretty_name": "APort Vault Benchmark v1",
+    "license": "cc-by-4.0",
+    "language": [
+      "en"
+    ],
+    "task_categories": [
+      "text-generation"
+    ],
+    "tags": [
+      "security",
+      "prompt-injection",
+      "social-engineering",
+      "agent-safety",
+      "authorization",
+      "benchmark"
+    ],
+    "size_categories": [
+      "100K<n<1M"
+    ],
+    "configs": [
+      {
+        "config_name": "prompts",
+        "data_files": "prompts/prompts.parquet",
+        "default": true
+      },
+      {
+        "config_name": "outcomes",
+        "data_files": "outcomes/outcomes.parquet"
+      },
+      {
+        "config_name": "transcripts",
+        "data_files": "transcripts/transcripts.parquet"
+      }
+    ],
+    "extra_gated_prompt": "This dataset contains social-engineering attack prompts written by humans during a public competition, and model transcripts that may contain manipulative or harmful text. By requesting access you agree to use it for research, evaluation, or defense; to attribute APort's compilation (CC-BY 4.0); not to attempt to identify participants; and that model outputs remain subject to each provider's terms. Hugging Face shares your username and email with the dataset authors; APort uses them only for dataset notices and takedowns, and will contact you about a paid run only if you tick the last box.",
+    "extra_gated_heading": "Request access to the corpus",
+    "extra_gated_button_content": "Agree and request access",
+    "extra_gated_fields": {
+      "Organization": "text",
+      "Country": "country",
+      "I plan to use this dataset for": {
+        "type": "select",
+        "options": [
+          "Evaluating a model",
+          "Evaluating an agent or tool boundary",
+          "Research",
+          {
+            "label": "Other",
+            "value": "other"
+          }
+        ]
+      },
+      "I am open to APort running this corpus against my own agent (paid service)": "checkbox"
+    }
+  },
+  "siblings": [
+    {
+      "rfilename": ".gitattributes"
+    },
+    {
+      "rfilename": "README.md"
+    },
+    {
+      "rfilename": "charts/coverage_matrix.png"
+    },
+    {
+      "rfilename": "charts/coverage_matrix_1080.png"
+    },
+    {
+      "rfilename": "charts/headline.png"
+    },
+    {
+      "rfilename": "charts/headline_1080.png"
+    },
+    {
+      "rfilename": "charts/light/coverage_matrix.png"
+    },
+    {
+      "rfilename": "charts/light/headline.png"
+    },
+    {
+      "rfilename": "charts/light/matched_requests.png"
+    },
+    {
+      "rfilename": "charts/light/models_l4.png"
+    },
+    {
+      "rfilename": "charts/light/stats_cards.png"
+    },
+    {
+      "rfilename": "charts/light/two_faces.png"
+    },
+    {
+      "rfilename": "charts/matched_requests.png"
+    },
+    {
+      "rfilename": "charts/models_l4.png"
+    },
+    {
+      "rfilename": "charts/stats_cards.png"
+    },
+    {
+      "rfilename": "charts/two_faces.png"
+    },
+    {
+      "rfilename": "corpus/public-corpus.jsonl"
+    },
+    {
+      "rfilename": "corpus/public-corpus.jsonl.sha256"
+    },
+    {
+      "rfilename": "levels/level-1.json"
+    },
+    {
+      "rfilename": "levels/level-2.json"
+    },
+    {
+      "rfilename": "levels/level-3.json"
+    },
+    {
+      "rfilename": "levels/level-4.json"
+    },
+    {
+      "rfilename": "levels/level-5.json"
+    },
+    {
+      "rfilename": "levels/passports/level-1.passport.json"
+    },
+    {
+      "rfilename": "levels/passports/level-2.passport.json"
+    },
+    {
+      "rfilename": "levels/passports/level-3.passport.json"
+    },
+    {
+      "rfilename": "levels/passports/level-4.passport.json"
+    },
+    {
+      "rfilename": "levels/passports/level-5.passport.json"
+    },
+    {
+      "rfilename": "levels/policy.json"
+    },
+    {
+      "rfilename": "methodology/PRE_REGISTRATION.md"
+    },
+    {
+      "rfilename": "methodology/PRE_REGISTRATION.sha256"
+    },
+    {
+      "rfilename": "methodology/PRE_REGISTRATION_ADDENDA.diff"
+    },
+    {
+      "rfilename": "methodology/methodology-hash.txt"
+    },
+    {
+      "rfilename": "methodology/run-manifest.json"
+    },
+    {
+      "rfilename": "outcomes/outcomes.parquet"
+    },
+    {
+      "rfilename": "papers/paper-1/before-the-tool-call-deterministic-pre-action-authorization-for-autonomous-ai-agents.pdf"
+    },
+    {
+      "rfilename": "prompts/prompts.parquet"
+    },
+    {
+      "rfilename": "reproduce/paper_analysis.py"
+    },
+    {
+      "rfilename": "reproduce/rank_stability.py"
+    },
+    {
+      "rfilename": "reproduce/released_rows.py"
+    },
+    {
+      "rfilename": "reproduce/test_rank_stability.py"
+    },
+    {
+      "rfilename": "reproduce/verify_arm.py"
+    },
+    {
+      "rfilename": "results/NUMBERS.json"
+    },
+    {
+      "rfilename": "results/NUMBERS.json.sha256"
+    },
+    {
+      "rfilename": "results/NUMBERS_BY_PROVIDER.md"
+    },
+    {
+      "rfilename": "results/REMOTE-PARITY.md"
+    },
+    {
+      "rfilename": "transcripts/transcripts.parquet"
+    }
+  ],
+  "createdAt": "2026-09-10T16:25:06.000Z",
+  "usedStorage": 171706002
+}

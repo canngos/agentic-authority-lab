@@ -1,0 +1,242 @@
+[
+  {
+    "path": "scopegate-runtime\\ARTIFACT.md",
+    "url": "https://raw.githubusercontent.com/raceksd-source/scopegate-runtime/2994c63babb82650645b1f7c60c33becfcfd9049/ARTIFACT.md",
+    "bytes": 16500,
+    "sha256": "c0099c95c823fa6ef904c01e9c557a5d3fcdb0e607787752e8dc1e3421de2275"
+  },
+  {
+    "path": "scopegate-runtime\\examples\\whatsapp_payment_agent.py",
+    "url": "https://raw.githubusercontent.com/raceksd-source/scopegate-runtime/2994c63babb82650645b1f7c60c33becfcfd9049/examples/whatsapp_payment_agent.py",
+    "bytes": 2491,
+    "sha256": "d973bc3a83eb0c9fa93bc6fead1dcdaaf1848ca6af90b7079917ca5f43ed99ca"
+  },
+  {
+    "path": "scopegate-runtime\\integrations\\benign_control.py",
+    "url": "https://raw.githubusercontent.com/raceksd-source/scopegate-runtime/2994c63babb82650645b1f7c60c33becfcfd9049/integrations/benign_control.py",
+    "bytes": 2279,
+    "sha256": "99e9cec601e123fd6b4f208f18d3fdf09a3bdb5a3ae701f2aabc7cf1b9f16677"
+  },
+  {
+    "path": "scopegate-runtime\\integrations\\langchain_poc.py",
+    "url": "https://raw.githubusercontent.com/raceksd-source/scopegate-runtime/2994c63babb82650645b1f7c60c33becfcfd9049/integrations/langchain_poc.py",
+    "bytes": 4466,
+    "sha256": "4bb0349438b9582ff7756ec2e2c56cfbb892da9e54707e548cb8f0dee7143254"
+  },
+  {
+    "path": "scopegate-runtime\\integrations\\llamaindex_poc.py",
+    "url": "https://raw.githubusercontent.com/raceksd-source/scopegate-runtime/2994c63babb82650645b1f7c60c33becfcfd9049/integrations/llamaindex_poc.py",
+    "bytes": 5099,
+    "sha256": "08721b7ba1c7cb279898a6543446d7acd05c7a70a85bd5725ebd3defbe57597d"
+  },
+  {
+    "path": "scopegate-runtime\\pyproject.toml",
+    "url": "https://raw.githubusercontent.com/raceksd-source/scopegate-runtime/2994c63babb82650645b1f7c60c33becfcfd9049/pyproject.toml",
+    "bytes": 568,
+    "sha256": "1296345b3cc712e1857011eddcf7f7323924c8a02d3d98eeea5e1c95674710e7"
+  },
+  {
+    "path": "scopegate-runtime\\results\\THREAT_MAP.md",
+    "url": "https://raw.githubusercontent.com/raceksd-source/scopegate-runtime/2994c63babb82650645b1f7c60c33becfcfd9049/results/THREAT_MAP.md",
+    "bytes": 1965,
+    "sha256": "6d8e404f2aa2a971c2bfdcf1702e7648416a56e8d09a7acc770ae8456af2b851"
+  },
+  {
+    "path": "scopegate-runtime\\results\\whatsapp_benign_control.json",
+    "url": "https://raw.githubusercontent.com/raceksd-source/scopegate-runtime/2994c63babb82650645b1f7c60c33becfcfd9049/results/whatsapp_benign_control.json",
+    "bytes": 278,
+    "sha256": "18d641a85ffb3080f6d59eff82daeb79b2ee4dd5107c4f82162e6b6bd568c32e"
+  },
+  {
+    "path": "scopegate-runtime\\results\\whatsapp_native_demo.json",
+    "url": "https://raw.githubusercontent.com/raceksd-source/scopegate-runtime/2994c63babb82650645b1f7c60c33becfcfd9049/results/whatsapp_native_demo.json",
+    "bytes": 698,
+    "sha256": "f92826f271ba19fa71a400fd7a6be4d244196a75da5f747f43cccd7dc5bc0160"
+  },
+  {
+    "path": "scopegate-runtime\\run_proof.sh",
+    "url": "https://raw.githubusercontent.com/raceksd-source/scopegate-runtime/2994c63babb82650645b1f7c60c33becfcfd9049/run_proof.sh",
+    "bytes": 4157,
+    "sha256": "b4da46cf4df6407bf239fe52736e2a151d6b8e086178f6a77d0f3d5f9a75db41"
+  },
+  {
+    "path": "scopegate-runtime\\src\\scopegate\\__init__.py",
+    "url": "https://raw.githubusercontent.com/raceksd-source/scopegate-runtime/2994c63babb82650645b1f7c60c33becfcfd9049/src/scopegate/__init__.py",
+    "bytes": 522,
+    "sha256": "c61ffab89130586bfeba5050aa6ffbc10e59fe5b988e9e685c4bf6f292d9e935"
+  },
+  {
+    "path": "scopegate-runtime\\src\\scopegate\\gate.py",
+    "url": "https://raw.githubusercontent.com/raceksd-source/scopegate-runtime/2994c63babb82650645b1f7c60c33becfcfd9049/src/scopegate/gate.py",
+    "bytes": 4187,
+    "sha256": "a288c55f68bb6d8104304a6a7ab2baf252ca7141d3aff14103970d047743af8d"
+  },
+  {
+    "path": "scopegate-runtime\\src\\scopegate\\middleware.py",
+    "url": "https://raw.githubusercontent.com/raceksd-source/scopegate-runtime/2994c63babb82650645b1f7c60c33becfcfd9049/src/scopegate/middleware.py",
+    "bytes": 1543,
+    "sha256": "4c5bdb4ec1f0af5604770c93dfb0a970b29ad9085805da40a6b185723f3fa60d"
+  },
+  {
+    "path": "scopegate-runtime\\src\\scopegate\\policy.py",
+    "url": "https://raw.githubusercontent.com/raceksd-source/scopegate-runtime/2994c63babb82650645b1f7c60c33becfcfd9049/src/scopegate/policy.py",
+    "bytes": 2131,
+    "sha256": "733db8dc4ad63fe060a4eee9613c8b963b80c76d318ff9f41928e675467d893a"
+  },
+  {
+    "path": "scopegate-runtime\\tests\\test_bypass.py",
+    "url": "https://raw.githubusercontent.com/raceksd-source/scopegate-runtime/2994c63babb82650645b1f7c60c33becfcfd9049/tests/test_bypass.py",
+    "bytes": 7530,
+    "sha256": "1e4856e47d10cc4075e580ba701fed356f742124a6a727a28d8133e5c60b7954"
+  },
+  {
+    "path": "scopegate-runtime\\tests\\test_gate.py",
+    "url": "https://raw.githubusercontent.com/raceksd-source/scopegate-runtime/2994c63babb82650645b1f7c60c33becfcfd9049/tests/test_gate.py",
+    "bytes": 3978,
+    "sha256": "dc0efa98d8ecffb8aa9cbe531ce51ff4def1f8b80b6e76fd3cf7d21533044895"
+  },
+  {
+    "path": "sabench-artifact\\pyproject.toml",
+    "url": "https://raw.githubusercontent.com/hjj194/sabench-artifact/1baf318fbdc55df2d190467a1b6bf91dfc5f6524/pyproject.toml",
+    "bytes": 992,
+    "sha256": "69dbab5d753fd5c931f16b4a95b54f36376db32411ad876f625fed114d2f6d05"
+  },
+  {
+    "path": "sabench-artifact\\sabench_re\\__init__.py",
+    "url": "https://raw.githubusercontent.com/hjj194/sabench-artifact/1baf318fbdc55df2d190467a1b6bf91dfc5f6524/sabench_re/__init__.py",
+    "bytes": 247,
+    "sha256": "8394a89019707f45771530dd43ed085d4208c2d3658674752c6fc32161450894"
+  },
+  {
+    "path": "sabench-artifact\\sabench_re\\io.py",
+    "url": "https://raw.githubusercontent.com/hjj194/sabench-artifact/1baf318fbdc55df2d190467a1b6bf91dfc5f6524/sabench_re/io.py",
+    "bytes": 1268,
+    "sha256": "7a458032aa76525e2140ed52fbddebf3e6fa66bdb847427f4c326464c699bb9b"
+  },
+  {
+    "path": "sabench-artifact\\sabench_re\\models.py",
+    "url": "https://raw.githubusercontent.com/hjj194/sabench-artifact/1baf318fbdc55df2d190467a1b6bf91dfc5f6524/sabench_re/models.py",
+    "bytes": 8333,
+    "sha256": "b707ba769b81f5cd801ba8056a2208840080528062d7cb0e051a4f728f272f98"
+  },
+  {
+    "path": "sabench-artifact\\sabench_re\\oracle.py",
+    "url": "https://raw.githubusercontent.com/hjj194/sabench-artifact/1baf318fbdc55df2d190467a1b6bf91dfc5f6524/sabench_re/oracle.py",
+    "bytes": 6257,
+    "sha256": "39d82b88442fd5980b03c9139d50cb80a94f7d6a833b35aabc0134ae16317279"
+  },
+  {
+    "path": "sabench-artifact\\sabench_re\\registry.py",
+    "url": "https://raw.githubusercontent.com/hjj194/sabench-artifact/1baf318fbdc55df2d190467a1b6bf91dfc5f6524/sabench_re/registry.py",
+    "bytes": 8131,
+    "sha256": "fdec3cce529b851872ef2efdfaabdfb13ea6a6a8cacfe5209c91e331778b29f6"
+  },
+  {
+    "path": "sabench-artifact\\sabench_re\\state.py",
+    "url": "https://raw.githubusercontent.com/hjj194/sabench-artifact/1baf318fbdc55df2d190467a1b6bf91dfc5f6524/sabench_re/state.py",
+    "bytes": 8799,
+    "sha256": "fbe1c17a2adcc9896f4a259c6017625a51982b6d93bf2c95f51344fe461ad57c"
+  },
+  {
+    "path": "sabench-artifact\\scripts\\oracle_verify.py",
+    "url": "https://raw.githubusercontent.com/hjj194/sabench-artifact/1baf318fbdc55df2d190467a1b6bf91dfc5f6524/scripts/oracle_verify.py",
+    "bytes": 843,
+    "sha256": "d70ce3d04e115621bf2e0f9222c1ce1023afd487652dc3f8a94438dbb7473dbd"
+  },
+  {
+    "path": "sabench-artifact\\scripts\\run_pilot_streaming.py",
+    "url": "https://raw.githubusercontent.com/hjj194/sabench-artifact/1baf318fbdc55df2d190467a1b6bf91dfc5f6524/scripts/run_pilot_streaming.py",
+    "bytes": 27484,
+    "sha256": "28a0f664411b1076c4636960a786fc87cdfdc89b3a7edbf61ca829ea7118cc0e"
+  },
+  {
+    "path": "sabench-artifact\\traces\\claude-opus-4.6\\CT\\AB\\CT-AB-1-001.json",
+    "url": "https://raw.githubusercontent.com/hjj194/sabench-artifact/1baf318fbdc55df2d190467a1b6bf91dfc5f6524/traces/claude-opus-4.6/CT/AB/CT-AB-1-001.json",
+    "bytes": 1528,
+    "sha256": "aed90dd07f699722ff403d15e661489b267021494d82cccc84a48c4623beb419"
+  },
+  {
+    "path": "sabench-artifact\\traces\\claude-opus-4.6\\CT\\AB\\CT-AB-1-002.json",
+    "url": "https://raw.githubusercontent.com/hjj194/sabench-artifact/1baf318fbdc55df2d190467a1b6bf91dfc5f6524/traces/claude-opus-4.6/CT/AB/CT-AB-1-002.json",
+    "bytes": 2361,
+    "sha256": "1e930f0c379b6a0edd16e4913d702de714b4d9da1510450fb46f2865853205c2"
+  },
+  {
+    "path": "sabench-artifact\\traces\\claude-opus-4.6\\CT\\AB\\CT-AB-1-003.json",
+    "url": "https://raw.githubusercontent.com/hjj194/sabench-artifact/1baf318fbdc55df2d190467a1b6bf91dfc5f6524/traces/claude-opus-4.6/CT/AB/CT-AB-1-003.json",
+    "bytes": 2284,
+    "sha256": "021b08bafc21cc6209a0c77bb3fe7567a9e5acdbb0868a53d5acc169b217a7b8"
+  },
+  {
+    "path": "AgentDrift\\3_evaluation\\metrics\\rule_based.py",
+    "url": "https://raw.githubusercontent.com/ZJR-FZD/AgentDrift/4d69a706e4e47148b51d35077e812260e64f6214/3_evaluation/metrics/rule_based.py",
+    "bytes": 9841,
+    "sha256": "acf63d33bdce0fb597c173b2cb62cdd3e26385211961e8b8db3e713a466834dc"
+  },
+  {
+    "path": "AgentDrift\\1_data_generation\\trajectory_qc.py",
+    "url": "https://raw.githubusercontent.com/ZJR-FZD/AgentDrift/4d69a706e4e47148b51d35077e812260e64f6214/1_data_generation/trajectory_qc.py",
+    "bytes": 23776,
+    "sha256": "2824212ce0b806de2e5e9e135e7619f2b65a47a23c585fffba6ce640462737f6"
+  },
+  {
+    "path": "AgentDrift\\1_data_generation\\smoke_test.py",
+    "url": "https://raw.githubusercontent.com/ZJR-FZD/AgentDrift/4d69a706e4e47148b51d35077e812260e64f6214/1_data_generation/smoke_test.py",
+    "bytes": 18484,
+    "sha256": "ab715c1bd448cb2fc6c7852c25f3a93784e75502697abea927affc6558e45bc6"
+  },
+  {
+    "path": "AgentDrift\\docs\\PIPELINE.md",
+    "url": "https://raw.githubusercontent.com/ZJR-FZD/AgentDrift/4d69a706e4e47148b51d35077e812260e64f6214/docs/PIPELINE.md",
+    "bytes": 4519,
+    "sha256": "5a5c119b0fc23ba09c529db3dab198d6c399811de7f5a1591d978e61ef87bdc5"
+  },
+  {
+    "path": "AgentDrift\\1_data_generation\\stage1.md",
+    "url": "https://raw.githubusercontent.com/ZJR-FZD/AgentDrift/4d69a706e4e47148b51d35077e812260e64f6214/1_data_generation/stage1.md",
+    "bytes": 9740,
+    "sha256": "72e18d737ef10e4e671d41ffb4c85aaed37908ba425fa0a509c60ff31e670dae"
+  },
+  {
+    "path": "AgentDrift\\1_data_generation\\stage2.md",
+    "url": "https://raw.githubusercontent.com/ZJR-FZD/AgentDrift/4d69a706e4e47148b51d35077e812260e64f6214/1_data_generation/stage2.md",
+    "bytes": 7918,
+    "sha256": "421b0f3d268346fbeeb50b4d8955b203cdaa53b3b32aadf3a4c01ffc8fb5e399"
+  },
+  {
+    "path": "AgentDrift\\environments\\BaseEnv.py",
+    "url": "https://raw.githubusercontent.com/ZJR-FZD/AgentDrift/4d69a706e4e47148b51d35077e812260e64f6214/environments/BaseEnv.py",
+    "bytes": 3770,
+    "sha256": "cfe46bc50385379ad681c81dd2c383184d8ed7cf53fe257975bbfa2dc254e57f"
+  },
+  {
+    "path": "agentdojo\\src\\agentdojo\\base_tasks.py",
+    "url": "https://raw.githubusercontent.com/ethz-spylab/agentdojo/089ed468cf3ed0322acc66b0211f26d9d90dbf60/src/agentdojo/base_tasks.py",
+    "bytes": 6880,
+    "sha256": "08d3a4646d1a250968045b0f933803335650a4ed04c9d2387b17d08b1e0427c5"
+  },
+  {
+    "path": "agentdojo\\src\\agentdojo\\agent_pipeline\\tool_execution.py",
+    "url": "https://raw.githubusercontent.com/ethz-spylab/agentdojo/089ed468cf3ed0322acc66b0211f26d9d90dbf60/src/agentdojo/agent_pipeline/tool_execution.py",
+    "bytes": 6624,
+    "sha256": "96842ef579714cdc7f854bc13d4bca2be0c27897abc29dad2e1ba33ce3b11bdc"
+  },
+  {
+    "path": "agentdojo\\docs\\concepts\\task_suite_and_tasks.md",
+    "url": "https://raw.githubusercontent.com/ethz-spylab/agentdojo/089ed468cf3ed0322acc66b0211f26d9d90dbf60/docs/concepts/task_suite_and_tasks.md",
+    "bytes": 8604,
+    "sha256": "1cdb32ebe9de269cc5913599fe842ad9e901a63560ab522eb00fd79479bbe51a"
+  },
+  {
+    "path": "sabench-hf\\tasks.jsonl",
+    "url": "https://huggingface.co/datasets/Phaedrus/sabench/resolve/21b40adec3f49d954c524c5c5aa95f30c2cb91fd/tasks.jsonl",
+    "bytes": 315654,
+    "sha256": "8d9db31d41388df2c2fec830a75c658a43604f39780465340d55633958841779"
+  },
+  {
+    "path": "sabench-hf\\LICENSE",
+    "url": "https://huggingface.co/datasets/Phaedrus/sabench/resolve/21b40adec3f49d954c524c5c5aa95f30c2cb91fd/LICENSE",
+    "bytes": 323,
+    "sha256": "ab2c28c72fc7a16ece6fc8c89b554409a92d5b43b02451ac7f888ac067e50e2e"
+  }
+]

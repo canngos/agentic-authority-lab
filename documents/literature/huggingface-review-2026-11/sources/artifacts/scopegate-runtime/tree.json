@@ -1,0 +1,201 @@
+{
+  "sha": "2994c63babb82650645b1f7c60c33becfcfd9049",
+  "url": "https://api.github.com/repos/raceksd-source/scopegate-runtime/git/trees/2994c63babb82650645b1f7c60c33becfcfd9049",
+  "tree": [
+    {
+      "path": ".gitignore",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "45e05c27294f5f91fbce54ed7ee0341758daf041",
+      "size": 104,
+      "url": "https://api.github.com/repos/raceksd-source/scopegate-runtime/git/blobs/45e05c27294f5f91fbce54ed7ee0341758daf041"
+    },
+    {
+      "path": "ARTIFACT.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "b7d1b795dd3776bc5ab7de813d5bd171cf61a66d",
+      "size": 16500,
+      "url": "https://api.github.com/repos/raceksd-source/scopegate-runtime/git/blobs/b7d1b795dd3776bc5ab7de813d5bd171cf61a66d"
+    },
+    {
+      "path": "LICENSE",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "b37b06c10cbaaff03327c67303efd91e81689d29",
+      "size": 733,
+      "url": "https://api.github.com/repos/raceksd-source/scopegate-runtime/git/blobs/b37b06c10cbaaff03327c67303efd91e81689d29"
+    },
+    {
+      "path": "README.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "93dfc92e4e3e3d966b1e9eb468796b5c2c7f66ea",
+      "size": 3959,
+      "url": "https://api.github.com/repos/raceksd-source/scopegate-runtime/git/blobs/93dfc92e4e3e3d966b1e9eb468796b5c2c7f66ea"
+    },
+    {
+      "path": "examples",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "ce5e2cd90ea4224a9b3461ca481f694736859d4d",
+      "url": "https://api.github.com/repos/raceksd-source/scopegate-runtime/git/trees/ce5e2cd90ea4224a9b3461ca481f694736859d4d"
+    },
+    {
+      "path": "examples/whatsapp_payment_agent.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e2046d1ed6785b5c0d2ffad6e32627560f3b076f",
+      "size": 2491,
+      "url": "https://api.github.com/repos/raceksd-source/scopegate-runtime/git/blobs/e2046d1ed6785b5c0d2ffad6e32627560f3b076f"
+    },
+    {
+      "path": "integrations",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "a387854d569ef0c3f6a53c3b67d80b0dc58dcf34",
+      "url": "https://api.github.com/repos/raceksd-source/scopegate-runtime/git/trees/a387854d569ef0c3f6a53c3b67d80b0dc58dcf34"
+    },
+    {
+      "path": "integrations/benign_control.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "d0bdb283bad0d19a6bb2e57b607d1307221c71c9",
+      "size": 2279,
+      "url": "https://api.github.com/repos/raceksd-source/scopegate-runtime/git/blobs/d0bdb283bad0d19a6bb2e57b607d1307221c71c9"
+    },
+    {
+      "path": "integrations/langchain_poc.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "93d4105112056b8beddbd41bd21eef281399e27b",
+      "size": 4466,
+      "url": "https://api.github.com/repos/raceksd-source/scopegate-runtime/git/blobs/93d4105112056b8beddbd41bd21eef281399e27b"
+    },
+    {
+      "path": "integrations/llamaindex_poc.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "76f4d3b90aea0f37a566376c69f5d6a1180d2cca",
+      "size": 5099,
+      "url": "https://api.github.com/repos/raceksd-source/scopegate-runtime/git/blobs/76f4d3b90aea0f37a566376c69f5d6a1180d2cca"
+    },
+    {
+      "path": "pyproject.toml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "01701c3e567190fc62e1f78ee8e00b7ad532eb4e",
+      "size": 568,
+      "url": "https://api.github.com/repos/raceksd-source/scopegate-runtime/git/blobs/01701c3e567190fc62e1f78ee8e00b7ad532eb4e"
+    },
+    {
+      "path": "results",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "6e9a4305f83b46b59daa2ad23d1c929168b2d9ac",
+      "url": "https://api.github.com/repos/raceksd-source/scopegate-runtime/git/trees/6e9a4305f83b46b59daa2ad23d1c929168b2d9ac"
+    },
+    {
+      "path": "results/THREAT_MAP.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "843e4052d080ed1ba1b0c51c5b86d156ccd84db0",
+      "size": 1965,
+      "url": "https://api.github.com/repos/raceksd-source/scopegate-runtime/git/blobs/843e4052d080ed1ba1b0c51c5b86d156ccd84db0"
+    },
+    {
+      "path": "results/whatsapp_benign_control.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "5df1ae974a56c9ecf11c48319f2d97daf9f088dd",
+      "size": 278,
+      "url": "https://api.github.com/repos/raceksd-source/scopegate-runtime/git/blobs/5df1ae974a56c9ecf11c48319f2d97daf9f088dd"
+    },
+    {
+      "path": "results/whatsapp_native_demo.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "ee31c5196f4d34716e5e35b832556f2edc53f6bb",
+      "size": 698,
+      "url": "https://api.github.com/repos/raceksd-source/scopegate-runtime/git/blobs/ee31c5196f4d34716e5e35b832556f2edc53f6bb"
+    },
+    {
+      "path": "run_proof.sh",
+      "mode": "100755",
+      "type": "blob",
+      "sha": "f67b99326c58a448bb94228f8b9361d1dbe9567c",
+      "size": 4157,
+      "url": "https://api.github.com/repos/raceksd-source/scopegate-runtime/git/blobs/f67b99326c58a448bb94228f8b9361d1dbe9567c"
+    },
+    {
+      "path": "src",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "afaa23afc7e0c3b5d0606f73d37d8aeeafd3979d",
+      "url": "https://api.github.com/repos/raceksd-source/scopegate-runtime/git/trees/afaa23afc7e0c3b5d0606f73d37d8aeeafd3979d"
+    },
+    {
+      "path": "src/scopegate",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "fd9b9d0da1505c674756c84d439fc68766f43b3d",
+      "url": "https://api.github.com/repos/raceksd-source/scopegate-runtime/git/trees/fd9b9d0da1505c674756c84d439fc68766f43b3d"
+    },
+    {
+      "path": "src/scopegate/__init__.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "0b31b4689db4d9e608181ef551c452281dac7048",
+      "size": 522,
+      "url": "https://api.github.com/repos/raceksd-source/scopegate-runtime/git/blobs/0b31b4689db4d9e608181ef551c452281dac7048"
+    },
+    {
+      "path": "src/scopegate/gate.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "81d8be97274c9fc214f1abeaa3dcf821fa7f7231",
+      "size": 4187,
+      "url": "https://api.github.com/repos/raceksd-source/scopegate-runtime/git/blobs/81d8be97274c9fc214f1abeaa3dcf821fa7f7231"
+    },
+    {
+      "path": "src/scopegate/middleware.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "62d185d64d16bedf6172be1c1aa3670db911b220",
+      "size": 1543,
+      "url": "https://api.github.com/repos/raceksd-source/scopegate-runtime/git/blobs/62d185d64d16bedf6172be1c1aa3670db911b220"
+    },
+    {
+      "path": "src/scopegate/policy.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "0bc6b5affdd1da06ef5a3535e8cdb101ec4c6171",
+      "size": 2131,
+      "url": "https://api.github.com/repos/raceksd-source/scopegate-runtime/git/blobs/0bc6b5affdd1da06ef5a3535e8cdb101ec4c6171"
+    },
+    {
+      "path": "tests",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "478faf3b294789fae24f7710162a3679a2043057",
+      "url": "https://api.github.com/repos/raceksd-source/scopegate-runtime/git/trees/478faf3b294789fae24f7710162a3679a2043057"
+    },
+    {
+      "path": "tests/test_bypass.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "189a2dc06f42078b176ce492efae6901c1c176b4",
+      "size": 7530,
+      "url": "https://api.github.com/repos/raceksd-source/scopegate-runtime/git/blobs/189a2dc06f42078b176ce492efae6901c1c176b4"
+    },
+    {
+      "path": "tests/test_gate.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "aebf59dfc55117654a24ccc258b1fb62715ccf9d",
+      "size": 3978,
+      "url": "https://api.github.com/repos/raceksd-source/scopegate-runtime/git/blobs/aebf59dfc55117654a24ccc258b1fb62715ccf9d"
+    }
+  ],
+  "truncated": false
+}

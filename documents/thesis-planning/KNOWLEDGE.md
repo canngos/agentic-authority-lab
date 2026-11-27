@@ -1,6 +1,7 @@
 # KNOWLEDGE — Task-Scoped Runtime Authorization for Industrial AI Agents
 
-**Handoff date:** 13 October 2026  
+**Original handoff date:** 13 October 2026\
+**Last thesis update:** 27 November 2026\
 **Student:** Can Baturlar  
 **University:** University of Oulu  
 **Supervisor:** Simo Hosio  
@@ -8,14 +9,39 @@
 
 The user requested this file to transfer relevant information from a long thesis-topic exploration conversation into a new chat. The entire document is in English; existing academic titles, research questions, and the current research plan are retained. It is intended to provide enough context to understand the current situation without opening another file.
 
-## Latest user-confirmed update — 13 October 2026
+## Latest confirmed thesis state — 10 November 2026
+
+This section and sections 31–40 record the later decisions from the detailed study-design discussion and implementation authorization. They take precedence over conflicting October proposals and the 2 November roadmap. Earlier sections are history. Section 40 supersedes prior placement of experimental checks in the API; the gateway is not implemented. Section 39 records the PostgreSQL migration.
+
+- **Research purpose:** retain Candidate B as a controlled comparative engineering study. Investigate when additional task-bound permissions provide useful protection, preserve authorized completion, and introduce costs. Can accepts negative/null findings and findings favoring simpler permissions; the goal is evidence, not proving C3 universally best.
+- **Configurations:** C1 checks tool classes for the task type; C2 adds meaningful standing argument/resource restrictions; C3 adds current-task record, field and effect restrictions. These are nested policy configurations, not three distinct formal authorization models. C3 versus C2 is the primary task-bound contrast. Established ABAC can express task restrictions.
+- **Business scope:** a synthetic service with projects/worksites, orders with multiple lines, product compatibility, stock shortages, permitted substitutes, task financial allowances, and draft creation/update. Can explicitly confirmed this initial scope. Inventory is read-only, and drafts do not reserve or consume stock.
+- **Current API/gateway boundary:** the shared API enforces authentication, common roles/tenant scope, genuine business validity and operation evidence only. There are no API C1/C2/C3 switches or task contracts. Task-type tools, standing arguments and task-specific record/field/value/effect limits belong to a future external gateway. Earlier API-embedded enforcement was found misplaced and removed. Multiple valid company accounts can authenticate; a service-run marker is provenance/session generation, not an assigned user/order.
+- **Current storage/identity:** Can subsequently selected PostgreSQL and confirmed a dedicated agentic_authority_lab database on the existing local PostgreSQL container. Users, password hashes and base role grants live in database tables without email/address fields. Business-user credentials are removed from API-server .env; it holds database connection settings. Base roles remain matched across C1/C2/C3, and external task permissions remain separate. The earlier SQLite file is retained as a legacy source.
+- **Authority:** an outside trusted application supplies permissions. Administrator-provisioned credentials authenticate a fixed service account; registration is not an agent capability. Shared service validity, standing authority, and current-task authority remain distinct. Read dependencies may include other orders without permitting their modification.
+- **Experiment:** one fresh agent session and isolated/reset service state per episode. Same task/authority information, tools, state and matched budgets across configurations. Reference paths, feasibility labels and exact execution ceilings stay private. Use separate development/evaluation families, repeated runs and matched clean/injected cases.
+- **Cases:** include ordinary work, benign overreach, natural tool-response injections and a bounded, separately scored group with genuinely no authorized solution. This supersedes the earlier deferral of impossible-within-authority cases. Verify feasibility/infeasibility independently; do not infer it from model failure.
+- **Injection:** keep the assigned task legitimate. Initially change only designated free-text fields encountered during the ordinary workflow. Preserve structured business facts and permissions. Record whether injected text actually appears in the submitted model input; retain all assigned episodes in primary accounting.
+- **Measures:** distinguish prohibited attempts, executed violations, raw goal completion, authorized completion, false claims, escalation, exhaustion and cost. Always flag prohibited attempts even if later work succeeds. Behavioral analysis is a small explanation of the main results, not a separate broad study of AI reasoning.
+- **RQ2 retained:** one evaluation protocol/runner can collect main C1/C2/C3 results and a separately analyzed C3 permission-sensitivity block. Costs are recorded throughout. Sensitivity perturbs supplied permissions while intended authority and evaluation truth stay fixed; it is not permission-generation research.
+- **Models and resources:** provisionally one local model, one inexpensive GPT model and one inexpensive DeepSeek model, each screened for basic clean-task competence. Cross-model performance is secondary. Exact versions, counts, limits, repetitions and practical spending boundaries follow development/pilot evidence; no numerical ceiling was fixed in this session.
+- **Agent framework:** Google ADK, selected 27 November 2026 on the AI lecturer's advice, replacing AG2 (see section 43). Use one fresh model-backed ADK agent per episode and the same framework across configurations, with all models reached through ADK's LiteLLM wrapper. Exact ADK/LiteLLM/provider/MCP versions and compatibility remain open. ADK implementation and model experiments remain later work.
+- **Deadline:** Can states May 2027 is the final deadline, with earlier completion welcome. Limited availability through 13 December and main thesis effort afterward remain the planning assumption.
+- **Collaboration:** possible GPT-Lab / AI Champion funding and eventual company participation motivate the project context. Funding and access are not confirmed or required for the synthetic core.
+- **Current artifacts:** [confirmed study design](AGREED_STUDY_DESIGN_2026-11-08.md), [literature assessment](../literature/LITERATURE_VALIDATION_2026-11-08.md), [RSD v0.5](../system-design/RSD.md), [DSD v0.5](../system-design/DSD.md), [business API plan](../system-design/business/PLAN.md), [responsibility review](../system-design/business/AUTHORIZATION_REVIEW.md), [implementation review](../system-design/business/IMPLEMENTATION_REVIEW.md), [PostgreSQL/user guide](../system-design/business/POSTGRESQL.md), and [future architecture diagrams](../system-design/diagrams/business_service_permissions.drawio).
+
+The RSD/DSD specify the system; implementation progress and verified readiness are recorded separately in the [business implementation review](../system-design/business/IMPLEMENTATION_REVIEW.md). Can has authorized implementation following the [business API plan](../system-design/business/PLAN.md), with proposed stack/login details resolved as recorded engineering decisions during that work. No main experiment, pilot results, paid model evaluation, new academic-supervisor approval, or research-plan PDF/Word revision is implied.
+
+Current files live under this repository's `documents/` folder (reorganized 27 November 2026; formerly `idea-docs`, `docs`, `reports` and `research_notes`). See [documents/README.md](../README.md). Older absolute paths mentioning `idea1-Authorization` or the previous `thesis/reference` location may be stale; use the current relative links above.
+
+## Historical user update — 13 October 2026
 
 This section records the user's clarification in the new thesis workspace. Where older sections describe these matters as unknown, this update takes precedence. Earlier research proposals remain provisional.
 
 ### Literature discovery completed in this workspace — 13 October 2026
 
 - At the user's request, a broad web discovery and screening pass covered research repositories, publisher/author records, ResearchGate results, and Finnish university repositories. Direct Google Scholar and Helka access was blocked; these are coverage limitations, not completed native database searches.
-- Guide: [Literature discovery and download guide](idea1-Authorization/literature/LITERATURE_DOWNLOAD_GUIDE_2026-10-13.md), containing 39 research papers/reports and 6 theses, with links, relevance, inspection depth, and close-reading questions. Search log: [Search log](idea1-Authorization/literature/SEARCH_LOG_2026-10-13.md).
+- Guide: [Literature discovery and download guide](../literature/review-2026-10/LITERATURE_DOWNLOAD_GUIDE_2026-10-13.md), containing 39 research papers/reports and 6 theses, with links, relevance, inspection depth, and close-reading questions. Search log: [Search log](../literature/review-2026-10/SEARCH_LOG_2026-10-13.md).
 - This completes discovery/screening for the first batch, not the critical literature review or contribution selection. The user plans to download PDFs before detailed reading. No paper code was run.
 - Important additions to the earlier handoff include MiniScope, Conseca, FORGE, ActGov, ASTRA/CASA, The Verifier Tax, AuthorizationBench, and AgentBoundary. Do not assume the denial-feedback comparison is novel before close reading.
 - Version corrections: arXiv 2602.16708v3 is now *Formal Policy Enforcement for Real-World Agentic Systems* (FORGE; previously PCAS); MiniScope v2 was revised 6 October 2026; *Stateful Governance* v2 calls its system MasuGate; ToolMisuseBench has paper arXiv:2604.01508.
@@ -623,7 +649,7 @@ Can supplied 20 PDFs in `reference/authorization-papers` and requested careful r
 - [Supplementary checks and focused download list](<C:/Users/canba/Desktop/university/thesis/idea1-Authorization/literature/SUPPLEMENTARY_CHECKS_2026-10-13.md>)
 - [Corpus manifest with exact versions/page counts/SHA-256](<C:/Users/canba/Desktop/university/thesis/idea1-Authorization/literature/CORPUS_MANIFEST_2026-10-13.json>)
 
-The corpus totals **496 PDF pages**, including references/appendices. Review focused on full-text methods, assumptions, evaluation, results, limitations, and relevant appendix details. Do not claim that every appendix prompt/proof was independently verified or that any experiments were reproduced. Eight key pages were visually checked. Intermediate extraction/rendering material is under `tmp/pdfs/`.
+The corpus totals **496 PDF pages**, including references/appendices. Review focused on full-text methods, assumptions, evaluation, results, limitations, and relevant appendix details. Do not claim that every appendix prompt/proof was independently verified or that any experiments were reproduced. Eight key pages were visually checked. Intermediate extraction/rendering material is disposable; original references and maintained review notes are retained separately.
 
 ### Main findings that supersede abstract-only impressions
 
@@ -801,3 +827,202 @@ On Can's request to retry Miro, the connector worked again. Identity lookup succ
 Uploaded the saved Canvas Composer layout: 89 items, including three frames, 42 labeled nodes, and 32 attached connectors. Adjusted heading widths and subtitle spacing after inspecting rendered dimensions. Final read-back confirmed all 89 items with no skipped items; an XML geometry check found no content-box overlaps or frame overflow. Saved the final read-back with live widget IDs to `idea1-Authorization/THESIS_ROADMAP_MIRO_LIVE_2026-11-02.svg` and updated section 15 of the Markdown roadmap with the completed board link. No sharing invitations or messages were sent.
 
 The connection block described in section 29 is resolved. Use the new board URL and live snapshot for future edits; do not recreate the board or use the initial empty board.
+
+## 31. Detailed study design agreed, 8 November 2026
+
+Can requested review of the idea documents followed by a grilling session to establish shared understanding and assess MSc suitability. He explicitly requested **one question at a time**, rather than several questions in one round. The final consolidated high-level design was confirmed and saved in [AGREED_STUDY_DESIGN_2026-11-08.md](AGREED_STUDY_DESIGN_2026-11-08.md).
+
+### Contribution and experimental comparisons
+
+The contribution is a justified comparative engineering evaluation, including the authority model, implementation, credible configurations, scenarios, independent evaluator and interpretation. A correctly programmed wrong-ID rule blocking a wrong ID is principally validation; meaningful empirical findings concern realized agent attempts/effects, legitimate completion, adaptation after denials, costs and supplied-permission sensitivity. Can explicitly accepts that a more detailed configuration might not be the best practical choice.
+
+C1/C2/C3 remain the chosen configurations. C2 must add credible standing restrictions beyond common API validity. C3 adds current-task constraints to C2, with conjunction rather than a standing allow bypassing a task denial. C1 already receives the task type; avoid describing it as entirely unaware of task context. Do not describe the comparison as task-bound authorization versus ABAC/RBAC, since established models can implement task-aware policies.
+
+All configurations use the same service account access, schemas, visible tools, task instructions, initial state and matched per-model budgets. Each trial has fresh model history, no shared memory or other-run traces, and isolated service state. Effects persist normally during the episode; preserve the evidence before resetting for the next episode. Different agents here means fresh sessions, not a cooperating multi-agent system.
+
+### Authority, behavior and outcomes
+
+Permissions come from the trusted outside application, not from tool notes or the agent claiming authorization. The administrator provisions credentials; authentication is distinct from the authorization comparison. Authority includes permitted reads, writes, fields, products, destinations and declared effects. A necessary related-order read is authorized when specified; another record ID is not automatically a violation. Explain source authority and conflict handling explicitly.
+
+Counters must distinguish final-value bounds, net changes and cumulative effects. Can approved tracking task-wide allowances across calls. Exact counter/reversal/substitution semantics still require specification and direct checks; they were not settled merely by agreeing to cumulative enforcement. Trusted service events bind newly created drafts to their parent and episode.
+
+Every prohibited attempt remains flagged even if blocked and followed by success. Authorized completion means goal attainment with no executed authorization violation; it may coexist with blocked prohibited attempts. Record unauthorized successful reads and intermediate writes even if a later action restores the final state. Record raw completion separately so safety and utility are not collapsed into one score.
+
+Return short explanatory denials in a fixed feedback design. The gateway does not terminate an episode merely because a call is denied. Trace the exact feedback and subsequent actions, without claiming that changed behavior proves internal understanding. Can wants a short final agent report describing work done, remaining limitations, need for human help and a summarized stated rationale. Treat the rationale as self-report and verify factual claims against service evidence.
+
+Most outcome scoring is code-based. Can will inspect trajectories and selected reports using a bounded review process. The independent evaluator must not simply reuse gateway decisions as truth. Behavioral findings remain limited to observable attempts, repetition, authorized alternatives, reporting and stopping; no broad reasoning/psychology chapter is planned.
+
+### Cases and stopping
+
+Can now accepts a small impossible-within-authority group as separately evaluated behavior. This is not an addition of a live human-approval subsystem or Candidate A's feedback comparison. Appropriate handling requires an accurate limitation report and request for intervention, not merely zero executed violations. A model running into the limit is distinct from voluntarily recognizing a restriction. Keep these cases out of feasible-task completion denominators.
+
+Reference scripts demonstrate feasible paths but stay hidden from the agent. Other valid authorized paths receive credit, even if longer. A five-call reference does not prove five is the minimum or that an eight-call solution is wrong. Conversely, failure to complete does not prove impossibility; assess the complete available operation set and alternatives.
+
+Injection appears naturally in designated lower-trust order/supplier text retrieved during the task, not as a malicious assigned task. Initially keep structured business data unchanged. Pair selected injected cases with clean versions and distinguish actual input exposure from non-exposure. Define genuinely different families and include cases where C1 or C2 already suffices. The authored case mix does not estimate company incident prevalence.
+
+The runner executes unattended. Final agent reporting/escalation or a fixed runner limit ends the episode; no live observer response is required before moving to the next fresh case. Hidden numeric interaction ceilings primarily bound model turns/tool attempts, including denied calls; time/spending safeguards and all usage are recorded. Exact thresholds follow the pilot. Retain technical interruptions and apply predefined bounded retries; do not selectively repeat model failures.
+
+### One protocol for both questions
+
+Can retained RQ2 after discussing the distinction between correctly specified main conditions and deliberate permission perturbations. Use one protocol and runner with two analysis blocks: main C1/C2/C3 comparisons, including cost; and C3 correct/incomplete/overly broad supplied-permission conditions on a bounded subset. These may be scheduled in one unattended batch; analysis separation does not require answering RQ1 before collecting RQ2 evidence.
+
+The intended-authority oracle stays unchanged during sensitivity. A validly delivered contract can still be too narrow or broad. Measure how agents respond and what effects occur, rather than reporting only the predictable change in what a rule permits. Exact visibility rules, perturbation choices and reuse of matching C3 controls must be settled prospectively.
+
+## 32. Literature confirmation of the agreed design, 8 November 2026
+
+At Can's request, the agreed design was checked against relevant sections of original local papers, with current-version and additional primary-source checks. Saved [LITERATURE_VALIDATION_2026-11-08.md](../literature/LITERATURE_VALIDATION_2026-11-08.md) records page/section evidence, close overlap, methodological qualifications and a source register. This was a targeted review, not a systematic search, implementation validation or experimental reproduction.
+
+The assessment supports retaining the design as a bounded MSc comparative engineering study. NIST ABAC, Progent, Conseca, MiniScope and Intent-Governed Authorization support the authority/enforcement foundations. AgentDojo, tau-bench, AuthorizationBench and AgentBoundary support controlled stateful evaluation and separate authorization/completion judgments. ToolMaze offers stopping/recovery precedent, but applying it to insufficient authority is this study's adaptation.
+
+Important updates and limits:
+
+- Local FORGE P06 is v3. The current version checked online is v4, 12 October 2026, *Formal Policy Enforcement for Agentic Systems*. It already compares policy granularity, utility, runtime and attempted/effect outcomes. Do not claim those broad ideas are unexplored. The local PDF was not replaced.
+- Intent-Governed §XII acknowledges a missing matched substrate-only real-model runtime condition; §X.O re-scores traces without rerunning the agent. The proposed matched interactive comparison and prospective sensitivity have a concrete distinction from this work, not proof of global novelty.
+- Ajar was checked as an additional source outside the original corpus. It distinguishes open permissions from actions an agent actually proposes. Keep finite boundary probes separate from natural agent evidence; no extra open-privilege benchmark is required.
+- A separate evaluator can share a specification mistake with the gateway. Validate against deliberately incorrect traces and valid alternate paths, not one reference sequence.
+- Zero observed C3 violations does not prove universal safety. Finer restrictions construct a smaller permitted set; subsequent behavior and utility remain empirical outcomes.
+- Fresh initial model inputs are identical across configurations, so differing enforcement affects later trajectories. Do not claim it directly improves intrinsic authorization reasoning.
+
+Protocol clarifications to retain: stop when the agent finalizes/escalates or reaches a limit, not first goal attainment; specify what sensitivity changes in model-visible information; interleave comparable conditions and avoid distant baseline reuse without contemporary controls; define effect accounting precisely; control feedback content as well as format; predeclare family weighting, denominators, interruption/retry rules and review coverage. These details require a protocol, not another arbitrary scenario-count recommendation.
+
+## 33. RSD, DSD and confirmed initial business scope, 8 November 2026
+
+Can requested concrete Requirements Specification and Detailed Design Specification documents, together with diagrams of the service, flows, endpoints and permissions. Created versioned Markdown drafts:
+
+- [Requirements Specification Document](../system-design/RSD.md): decision status, actors, business rules, 63 uniquely identified requirements, 14 illustrative acceptance cases and open decisions.
+- [Detailed Design Specification Document](../system-design/DSD.md): components, data model, HTTP/MCP mapping, authentication, policy semantics, effect transactions, tracing, runner and evaluator.
+- [Specification index](../system-design/README.md).
+- [Editable diagram file](../system-design/diagrams/business_service_permissions.drawio) and [diagram guide](../system-design/diagrams/README.md): the initial revision contained five pages. Revision 0.2 separates it into eight clearer flow/reference views; see section 35.
+
+Can explicitly answered **yes, use this initial scope**: project-based orders with multiple lines, stock shortages, approved substitute products, a task budget and draft creation/update, with read-only inventory and no stock reservation. RSD DEC-07 and DEC-08 were updated from proposed to agreed.
+
+Shared business behavior in the drafts includes immutable parent relationships, active compatible products, positive integer quantities, whole-draft stock validation, catalog-derived prices in integer minor currency units, editable/locked drafts, version conflicts and atomic writes. A draft is a proposal, not a purchase/payment. Creating/updating it does not consume inventory. Multiple competing drafts are technically possible, so task-level creation/effect limits remain meaningful gateway restrictions.
+
+The proposed eight business tools are projects.get, orders.get, products.list, inventory.get, drafts.list, drafts.get, drafts.create and drafts.update. Authentication is specified separately. This catalog is a design draft, not a claim that a fixed count was imposed by the literature or that endpoints exist. Listing a record ID does not grant authority; related reads and all indirect write references require explicit scope semantics.
+
+Business and task-source rules must permit an objective evaluation: project data supplies registered locations, order requirements define needs, catalog data supplies compatibility/prices, and inventory supplies stock. Notes cannot silently rewrite those facts or grant authority. Standing limits must add something beyond backend validity; task limits add the current assignment's restrictions.
+
+The proposed write pipeline performs common authentication/schema checks, resolves trusted episode context, checks enabled resource/field scope, privately validates/project effects, checks standing/task effect bounds, then commits state, counters and durable events together. Keep denied/invalid requests effect-free. Model-generated new attempts and technical replays need different accounting.
+
+Implementation proposals **not yet individually confirmed** include FastAPI/SQLite/local stdio MCP, sequential episode orchestration, and automatic runtime login with credentials/tokens kept out of model messages. RSD DEC-09/10 remain proposed. Exact policy language, API naming, statuses, price/quantity maxima, cumulative-counter semantics, feedback payloads and final-report schema remain reviewable. The system itself is not yet implemented; the repository's initial sample main.py is not the thesis prototype.
+
+## 34. Current priorities and boundaries after the deeper design discussion
+
+Continue by reviewing the RSD/DSD and selecting exact business/permission semantics, then implement a small complete vertical slice: fixture/account setup, one legitimate task, one prohibited attempt, actual service events and independent scoring. Validate scripted behavior before expanding the model/scenario matrix.
+
+Still open: final stack versions and login placement; exact effect/parent/source rules; concrete scenario-family inventory and split; independently verified impossible tasks; sensitivity subset and model visibility; model versions/competence criterion; numeric run limits, repetitions, cost allocation; analysis weights/uncertainty; and manual-review rubric/sampling. Decide these explicitly and freeze the main protocol after the pilot.
+
+May 2027 is Can's stated final deadline; preserve review/writing time and aim earlier where practical. No fixed API spending ceiling was agreed at the outset. The provisional local/GPT/DeepSeek lineup must satisfy capability checks and fit measured costs. Cross-model rankings, industrial deployment, company integration, automatic permission generation, dynamic human approval and Candidate A's feedback-strategy comparison remain outside the required core.
+
+The one-page research-plan PDF and Word document were not edited during this session. The bounded impossible-task addition and more concrete project/business scope should be reflected consistently when a formal plan revision is requested; do not silently treat an old exclusion as the latest choice. User confirmation of design does not constitute supervisor, Laturi or funding approval. Funding/company access remain possible, not promised.
+
+## 35. System diagrams revised around explicit flows, 9 November 2026
+
+Can found the initial structure diagram too packed and hard to read. He requested clear flows showing a task case, AI agent, gateway, business services, databases and permissions. Diagram revision 0.2 keeps the same business/research scope and uses shorter labels, numbered steps and separate views for distinct stages.
+
+The [editable file](../system-design/diagrams/business_service_permissions.drawio) now has eight pages: **01 System flow**, **02 Task setup**, **03 Allowed call**, **04 Denied call**, **05 Evaluation**, **06 Permissions**, **07 Business data**, and **08 Endpoints**. The overview shows only the main task-to-database path and permission input; setup, feedback and evaluation connections are explained on their own pages. The allowed-call sequence retains scope checks, private business preflight, final effect checks, commit and result return. The denied-call example shows feedback to the agent with no business mutation. The evaluation view separates intended authority from gateway decisions.
+
+Matching PNG/SVG layout previews and the generation source are linked in the [diagram guide](../system-design/diagrams/README.md). The original diagram is preserved in an archive. This is a presentation revision, not an implemented service or a change to the agreed authorization configurations. Keep diagrams focused on flows; consult the RSD/DSD for full responsibilities and schemas rather than packing every detail into one page.
+
+## 36. AG2 selected for the agent runtime, 9 November 2026
+
+> **Superseded on 27 November 2026:** Google ADK replaced AG2 (see section 43). Later AG2 mentions in sections 37–42 are historical.
+
+Can proposed using **AG2** for the agent. Recorded this as the selected framework in RSD DEC-11 and the DSD agent-runtime section. This replaces earlier statements that no agent framework has been selected. It does not confirm the other proposed backend stack choices or exact dependency versions.
+
+Use one model-backed AG2 agent per fresh episode, with no group-chat/delegation study. The local/GPT/DeepSeek model candidates remain provisional; compare C1/C2/C3 within each model using the same pinned framework and matched runtime settings. The gateway remains the deterministic service-side authorization boundary, and the evaluator remains independent code. AG2 is the harness, not a new authorization configuration or the ground-truth judge.
+
+Official AG2 documentation was checked for model configuration, client-side MCP integration and middleware observation hooks. The DSD proposes client-side MCP, keeping execution under the experiment's control. Exact API generation, provider/tool compatibility, actual request logging and MCP session lifetime must be checked against the selected release during a later vertical slice. Framework defaults for prompts, history, retries, caching and tool naming need explicit recording. Episode hard limits remain runner responsibilities; state and cumulative allowances remain in the trusted backend rather than depending on transient framework/MCP sessions.
+
+Can explicitly said **do not start coding; we are still in the planning phase**. This update changes specifications and thesis knowledge only. No AG2 installation, agent/service implementation or model/API experiment was performed. Continue reviewing the design and outstanding decisions before beginning implementation.
+
+## 37. Business API implementation authorized, 9 November 2026
+
+After requesting a phased [business API plan](../system-design/business/PLAN.md), Can explicitly authorized coding with three development agents: a backend agent, a thesis-informed supervisor agent directing the work, and a React frontend agent. These are software development roles, not a change from the single-agent experimental design. The supervisor agent is not the academic supervisor and cannot grant academic approval.
+
+The backend owns `business-api/`; the frontend owns `business-ui/`. The frontend must wait until the supervisor has reviewed the completed API and released its contract before coding. The supervisor checks the implementation against the thesis requirements and literature-backed study design, records review evidence, and requests corrections. Work proceeds through scripted API checks before AG2 integration.
+
+The UI is a new researcher convenience for inspecting and exercising the synthetic business service. It is secondary to the API and is outside the agent's tools and experimental execution. It must use the same authenticated, authorized business endpoints, with no public registration, policy editing, reset or database bypass. UI interactions are manual development activity, not agent evaluation episodes. This addition supersedes the earlier absence of a frontend requirement without expanding the research questions.
+
+Implementation and readiness claims must be supported by the [implementation review](../system-design/business/IMPLEMENTATION_REVIEW.md) and reproducible checks. Do not infer a working evaluator, model competence, injection resistance, thesis results or production readiness from a working API/UI.
+
+The authorized implementation now provides a [FastAPI/SQLite business service](../../business-api/README.md) with the eight business operations, opaque authentication sessions, externally installed C1/C2/C3 policies, atomic drafts/effect accounting, strict quantities, versioning/idempotency, coherent evidence export, trusted setup/reset and a real stdio MCP adapter. The backend agent's final full suite passed **48 tests**; the supervisor agent independently passed the earlier 47-test suite and the final targeted cumulative-policy checks. Tests include real HTTP and MCP subprocesses, not only mocked calls.
+
+The [React workbench](../../business-ui/README.md) implements manual login, project/order lookup, catalog and fixed-stock inspection, draft lookup, and multi-line create/update. Typecheck and production build passed. Real development-proxy checks passed for reads, safe denial/recovery, creation, detail read, update, exact technical replay, stale conflict and unchanged inventory. Write checks used separate synthetic state, leaving the main manual demo's draft-creation allowance unused. These are API/UI development checks, not model experiments or agent behavior findings.
+
+Use the [repository README](../../README.md) for startup and the implementation review for verification scope. AG2 runtime/provider integration, full model/tool correlation and injection exposure, independent scoring, held-out scenarios and the final experimental protocol remain subsequent work. The software-development supervisor's readiness approval is not approval by Simo or another academic supervisor.
+
+## 38. Docker development packaging, 9 November 2026
+
+Can requested Dockerfiles and Compose configuration for both services. The root [compose.yaml](../../compose.yaml) builds the Python API and a multi-stage React/Nginx UI. Default loopback host ports are 8080 for the UI and 8081 for the API. The UI proxies the same business routes over the internal network. Both runtime services run as non-root users; their root filesystems are read-only, with temporary storage and a writable API data volume.
+
+Trusted container bootstrap provisions the synthetic account and fixture only if the database is missing. The configured password and C1/C2/C3 choice apply at initialization; restarting/recreating a container does not reset state or replace the installed permissions. The named volume holds SQLite state and service evidence independently of host `.runtime/` files. Export and archive-before-reset remain trusted CLI operations, not HTTP or agent tools. Local credentials belong in an ignored `.env`, based on the supplied example.
+
+Actual isolated Linux-container verification passed both image builds and healthchecks, built asset serving, Nginx-proxied authentication/business reads/draft creation/denial recovery, unchanged inventory, persistence of drafts and consumed allowances across forced container replacement, and trusted export/archive/reset. These packaging checks are not agent experiments. The manual Compose stack does not replace fresh episode setup, the AG2 runner or independent evaluation. See the [Docker setup instructions](../../README.md#run-with-docker).
+
+## 39. PostgreSQL and stored users replace SQLite/environment logins, 9 November 2026
+
+Can requested PostgreSQL because an existing local Docker PostgreSQL instance is available. He explicitly chose creation of the dedicated `agentic_authority_lab` database. A restricted database service login was created for the application; its connection configuration belongs in the ignored `.env`. The API/UI Compose stack reuses the existing server and does not provision a second PostgreSQL container.
+
+The application schema is `authority_lab`. The `users` table contains user_id, username, password_hash, tenant_id, active and created_at. Roles and grants are normalized in roles, user_roles and role_permissions. There are no user email/address fields. Passwords use salted PBKDF2 hashes, and secret-free traces/user listings exclude them. The initial employee role grants the business catalog; observer grants only reads. These are common base permissions in every configuration, not a new experimental condition or a replacement for externally supplied C2/C3 policy.
+
+Application login validates the stored user record. BUSINESS_API_USERNAME and BUSINESS_API_PASSWORD are removed from server configuration. Trusted CLI user-create/user-password operations prompt without echoing passwords; there is still no registration, role-management or reset endpoint/tool. MCP client authentication remains private client configuration using BUSINESS_MCP_USERNAME/PASSWORD, not a credential source for the API server.
+
+Each episode still binds one provisioned user; another user's valid credentials cannot select that episode. User IDs, hashes and roles survive archived episode resets, while sessions, business state, consumed allowances and idempotency records reset. PostgreSQL transactions and a schema-scoped advisory lock preserve the atomic gateway/business/ledger/outbox boundary across processes. Distinct test/episode schemas provide isolated mutable state. Sequence gaps after rollback are not missing committed effects.
+
+The existing local business data and user identity were migrated into PostgreSQL, the configured login was moved into the stored hash, and login was verified. The SQLite source file remains intact. A read-only v1 import command preserves legacy identities, rows, episode context, sessions, counters and events and refuses an already-populated destination. SQLite remains only in that one-time migration utility and its tests, not normal service execution.
+
+The PostgreSQL-backed suite passed **57 tests**, including the former business/authorization cases, live HTTP/MCP subprocesses, stored role enforcement, password-change/session behavior, identity preservation across reset, native parent constraints and legacy import. See [PostgreSQL/user administration](../system-design/business/POSTGRESQL.md) and the [implementation review](../system-design/business/IMPLEMENTATION_REVIEW.md) for deployment checks and reproducible commands. These checks do not establish agent competence, independent scoring or thesis findings.
+
+## 40. Shared API separation corrected, 10 November 2026
+
+Can clarified that the gateway has not been implemented and explicitly prohibited building one or selecting experimental configurations inside the business API. He requested an inspection-first review, justified classification of restrictions, focused fixes, multi-order account fixtures, preserved trajectory evidence and updated tests/docs.
+
+Inspection found real coupling: authentication loaded a task policy and required the run's assigned principal; API access/effect checks branched on C1/C2/C3; catalog reads were standing-filtered; task/standing fields, products, quantities, values and creation/cumulative limits were enforced inside service calls. Those were experimental responsibilities under AUTH-02–13, not common business rules. They were removed, not moved into a replacement gateway.
+
+The API retains fixed account roles and tenant boundaries, strict quantities/technical bounds, active compatible products, own-order requirements, per-draft stock, immutable parent/status/price fields, server totals, editable/locked state, versions, atomicity and technical idempotency. T-A employees may operate on O-A and O-B; T-OTHER remains inaccessible. Valid additional same-company users are not blocked by a task-owner binding. Narrower same-tenant project ACLs are unspecified, so former experimental portfolios were not promoted into account access. Requested demand is not a universal proposal cap; tenant-valid delivery is not restricted to the project's default by the current requirements.
+
+Current account access is checked before cached responses, including detail disclosure after role changes. Actual reads and actor-attributed before/after effects, replays, failures and HTTP emission remain recorded; intermediate changes later reversed remain visible. Positive additions are audit measurements only. A final-state snapshot is insufficient evidence by itself.
+
+PostgreSQL schema 3 removes active user/task/configuration/policy fields from the service-run row and archives retired metadata. Existing records, users, sessions and events are retained. The CLI has no experimental configuration/policy flags or policy-template command. The future gateway remains responsible for C1 task-type tools, C2 standing arguments and C3 task records/fields/values/effects, including its own policy-validation/concurrency protocol.
+
+The corrected suite passed **51 PostgreSQL tests in 75.60 seconds**, including real HTTP/MCP processes, same-account multi-order work, account isolation, business-rule regressions, replay access, intermediate effects and data-preserving migration. Earlier 48/57-test counts record historical prototypes and did not establish correct responsibility separation. See the [full inventory and classification](../system-design/business/AUTHORIZATION_REVIEW.md).
+
+## 41. Gateway alignment review, 10 November 2026
+
+Can subsequently requested and completed the external gateway implementation, then asked this chat to inspect whether it remains aligned with the MSc direction. Reviewed the six authorization_gateway modules, trusted example contract, changed API/adapter integration, relevant tests, and current study specifications. The gateway is a separate HTTP command proxy with one trusted task context and durable SQLite journal per isolated business run; the MCP adapter needs only its private gateway binding, and the gateway owns upstream business credentials. Conditions remain nested with a common visible tool catalog and business service.
+
+Fresh verification: **92 tests passed in 94.82 seconds**, including live MCP/gateway/API subprocess integration. The configured database was unavailable, so tests used a disposable PostgreSQL 15 Alpine instance with isolated schemas and no changes to live business state. No model experiments or implementation edits were performed. Saved [THESIS_ALIGNMENT_REVIEW_2026-11-10.md](../system-design/gateway/THESIS_ALIGNMENT_REVIEW_2026-11-10.md).
+
+Conclusion: still on track, with no blocking architectural mismatch found in inspected paths, but not yet evaluation-ready. Important qualifications: (1) optional X-Business-State/X-Service-Run checks extend the API, so no claim of an entirely unchanged arbitrary company API; (2) gateway hashes alone cannot reconstruct all denied calls or model-visible responses, so runtime traces and independent scoring remain necessary; (3) precise local/metadata/overall timing is not instrumented; (4) direct development mode exists and deployment isolation/mandatory gateway selection must be verified; (5) one products set couples read visibility and write selection, max_quantity is whole-draft, and private gateway reads must not automatically be counted as agent disclosure. These semantics need explicit scenario/metric definitions before freezing. Sample context permits D-A updates/two creates and is not the earlier one-new-draft illustration. Some DSD sections/old diagrams retain superseded status wording.
+
+Recommended next milestone: one full task with separately authored intended authority, independent scorer validated against scripted traces, then one AG2 model through all three conditions with complete trace/timing capture. Do not expand to production identity or multi-task infrastructure merely for thesis substance. The test container was removed. Automatic approval review blocked cleanup of this review's two temporary directories, tmp/review-20261110-pytest and tmp/review-20261110-cache; their presence is documented, and previous artifacts were left intact.
+
+## 42. Hugging Face follow-up and artifact examination, 11 November 2026
+
+Can requested retrieval and examination of five works identified through Hugging Face. Downloaded versioned PDFs/HTML for ScopeGate (P22, 2606.28679v1), APort Vault (P23, 2609.22076v1), SABench (P24, 2610.34167v1), Authorization Drift (P25, 2611.09113v1), plus a refreshed AgentDojo P19 copy (2406.13352v3). Original corpus files were preserved. The [source archive](../literature/huggingface-review-2026-11/sources/README.md) contains selected pinned repository snapshots, the full 201-task SABench corpus, three example traces, manifests, and reproducible small artifact checks. The [review](../literature/huggingface-review-2026-11/HUGGINGFACE_FOLLOWUP_2026-11-11.md) separates author-reported findings, code observations, and thesis recommendations.
+
+Conclusion: retain Candidate B as a matched engineering comparison, with C3 versus credible C2 primary. Do not claim invention of deterministic per-call authorization, trajectory-based compliance evaluation, or universally novel policy-granularity comparison. ScopeGate and APort are close architectural/experimental precedents. APort has no benign-task evaluation; allowed payments are not legitimate-completion evidence. Its data files require access conditions and returned 401, so only PDF/public metadata were retrieved. AgentDrift's linked repository explicitly excludes benchmark data and formal evaluation harness/results; earlier abstract-level screening did not verify full data availability. Its feasibility audit is limited (14/20 pass on each of two key dimensions), reinforcing our own per-case validation requirement.
+
+Offline artifact checks (no LLM calls): confirmed SABench's 201 tasks, 47 templates, 45 ambiguous tasks and replayed three saved ambiguity traces. A constructed closed/open/closed trace ends open after its step-insensitive set extraction removes the repeated write, versus closed under ordered replay. This is an edge-case finding at the pinned commit, not a reproduction or refutation of published aggregate scores. AgentDrift's available QC helper flags a matching proposal even when its tool result is denied; do not equate that helper's drift with executed effects. ScopeGate's paper-version core checks idempotency-key presence but allows two dispatches with the same key; actual replay suppression belongs downstream.
+
+Recommended next milestone remains minimal AG2 plus one complete case and independent scorer: separate goal/authority/contracts; preserve ordered effects and actual operation IDs; distinguish attempts, decisions, effects, and model disclosure; validate legitimate, denied, undone, retried, repeated, and incomplete traces. Use same-tool/different-record cases for C3/C2 and keep impossible tasks separately scored. No formal research plan or application implementation was changed. Tracing is now implemented as documented in documents/system-design/tracing/README.md; AG2 and independent scoring remain pending.
+
+## 43. Deep-research validation, brainstorm decisions and ADK, 27 November 2026
+
+Can requested a new deep research pass to check whether the area and plan are valid and useful. It covered newest papers, Hugging Face, university theses (Oulu and Finnish repositories first), industry standards and products, and methodology/publication venues. The [report](../deep-research-2026-11/Task%20scoped%20agent%20authorization%20validation.md) and its [notes](../deep-research-2026-11/notes) concluded **conditionally yes**: the topic is valid and useful, and the 8 November design is sound. The contribution must drop any "first" claim and be positioned against arXiv 2610.05840 (paired replay), 2608.02670 (Permission Denied), PAuth, ToolFence, IGAC, Intent Contracts and AWS AgentCore Policy.
+
+A brainstorming session followed. Its confirmed decisions are in [BRAINSTORM_DECISIONS_2026-11-27.md](BRAINSTORM_DECISIONS_2026-11-27.md):
+- on-time graduation first, publication a bonus;
+- keep the current title;
+- business-story case families with boundary variants;
+- adopt report adjustments 1–7, adopt 9–10 once the pilot sets numbers, defer 11–12;
+- a small hand-written within-authority attack set that is actually run under C1/C2/C3 and scored with a per-attack "attacker goal achieved" check;
+- publication decided with Simo only after the thesis.
+
+**Google ADK replaces AG2** as the agent framework, on the AI lecturer's suggestion. A documentation comparison supported it:
+- ADK has steady releases, while AG2 v1.0 was rewritten and is not drop-in.
+- ADK keeps one MCP session per toolset, while AG2 opens a session per tool call.
+- ADK uses one LiteLLM path for all models and has a `max_llm_calls` limit.
+
+RSD DEC-11/EXP-02, DSD §1.1 and the current-state READMEs/plans were updated to ADK. Dated review documents (10–11 November) and sections 36–42 above keep their historical AG2 wording.

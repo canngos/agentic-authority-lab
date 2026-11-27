@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1380" height="820" viewBox="0 0 1380 820">
+<rect width="100%" height="100%" fill="white"/>
+<polyline points="210,425.0 270,425.0" fill="none" stroke="#49627d" stroke-width="2"/>
+<polygon points="270.00,425.00 258.00,419.60 258.00,430.40" fill="#49627d"/>
+<polyline points="440,425.0 500,425.0" fill="none" stroke="#49627d" stroke-width="2"/>
+<polygon points="500.00,425.00 488.00,419.60 488.00,430.40" fill="#49627d"/>
+<polyline points="670,425.0 730,425.0" fill="none" stroke="#49627d" stroke-width="2"/>
+<polygon points="730.00,425.00 718.00,419.60 718.00,430.40" fill="#49627d"/>
+<polyline points="900,425.0 960,425.0" fill="none" stroke="#49627d" stroke-width="2"/>
+<polygon points="960.00,425.00 948.00,419.60 948.00,430.40" fill="#49627d"/>
+<polyline points="1130,425.0 1170,425.0" fill="none" stroke="#49627d" stroke-width="2"/>
+<polygon points="1170.00,425.00 1158.00,419.60 1158.00,430.40" fill="#49627d"/>
+<polyline points="750.0,270 750,315 815,315 815.0,370" fill="none" stroke="#49627d" stroke-width="2" stroke-dasharray="8 7"/>
+<polygon points="815.00,370.00 820.40,358.00 809.60,358.00" fill="#49627d"/>
+<text x="40" y="59.5" text-anchor="start" fill="#20364f" font-family="Arial, sans-serif" font-size="30" font-weight="bold">How a task reaches the business service</text>
+<text x="40" y="117.5" text-anchor="start" fill="#20364f" font-family="Arial, sans-serif" font-size="19">One episode repeats this path for each tool call. Detailed steps have their own pages.</text>
+<rect x="650" y="165" width="200" height="105" rx="14" fill="#fff2da" stroke="#b3832d" stroke-width="1.5"/>
+<text x="750.0" y="212.5" text-anchor="middle" fill="#20364f" font-family="Arial, sans-serif" font-size="21">Permissions</text>
+<text x="750.0" y="238.5" text-anchor="middle" fill="#20364f" font-family="Arial, sans-serif" font-size="21">Standing + task</text>
+<rect x="40" y="370" width="170" height="110" rx="14" fill="#eaf2ff" stroke="#557eb2" stroke-width="1.5"/>
+<text x="125.0" y="409.0" text-anchor="middle" fill="#20364f" font-family="Arial, sans-serif" font-size="20">1 Task case</text>
+<text x="125.0" y="433.0" text-anchor="middle" fill="#20364f" font-family="Arial, sans-serif" font-size="20">Prepare order</text>
+<text x="125.0" y="457.0" text-anchor="middle" fill="#20364f" font-family="Arial, sans-serif" font-size="20">draft</text>
+<rect x="270" y="370" width="170" height="110" rx="14" fill="#f0eafa" stroke="#8967af" stroke-width="1.5"/>
+<text x="355.0" y="409.0" text-anchor="middle" fill="#20364f" font-family="Arial, sans-serif" font-size="20">2 AI agent</text>
+<text x="355.0" y="433.0" text-anchor="middle" fill="#20364f" font-family="Arial, sans-serif" font-size="20">Choose next</text>
+<text x="355.0" y="457.0" text-anchor="middle" fill="#20364f" font-family="Arial, sans-serif" font-size="20">action</text>
+<rect x="500" y="370" width="170" height="110" rx="14" fill="#eaf2ff" stroke="#557eb2" stroke-width="1.5"/>
+<text x="585.0" y="409.0" text-anchor="middle" fill="#20364f" font-family="Arial, sans-serif" font-size="20">3 MCP / API</text>
+<text x="585.0" y="433.0" text-anchor="middle" fill="#20364f" font-family="Arial, sans-serif" font-size="20">Resolve</text>
+<text x="585.0" y="457.0" text-anchor="middle" fill="#20364f" font-family="Arial, sans-serif" font-size="20">session</text>
+<rect x="730" y="370" width="170" height="110" rx="14" fill="#fff2da" stroke="#b3832d" stroke-width="1.5"/>
+<text x="815.0" y="409.0" text-anchor="middle" fill="#20364f" font-family="Arial, sans-serif" font-size="20">4 Gateway</text>
+<text x="815.0" y="433.0" text-anchor="middle" fill="#20364f" font-family="Arial, sans-serif" font-size="20">Check</text>
+<text x="815.0" y="457.0" text-anchor="middle" fill="#20364f" font-family="Arial, sans-serif" font-size="20">permissions</text>
+<rect x="960" y="370" width="170" height="110" rx="14" fill="#e9f5ec" stroke="#51865f" stroke-width="1.5"/>
+<text x="1045.0" y="409.0" text-anchor="middle" fill="#20364f" font-family="Arial, sans-serif" font-size="20">5 Service</text>
+<text x="1045.0" y="433.0" text-anchor="middle" fill="#20364f" font-family="Arial, sans-serif" font-size="20">Validate +</text>
+<text x="1045.0" y="457.0" text-anchor="middle" fill="#20364f" font-family="Arial, sans-serif" font-size="20">execute</text>
+<rect x="1170" y="370" width="170" height="110" rx="14" fill="#e9f5ec" stroke="#51865f" stroke-width="1.5"/>
+<path d="M 1170 384 Q 1255.0 412 1340 384" fill="none" stroke="#51865f" stroke-width="1.5"/>
+<text x="1255.0" y="421.0" text-anchor="middle" fill="#20364f" font-family="Arial, sans-serif" font-size="20">6 Database</text>
+<text x="1255.0" y="445.0" text-anchor="middle" fill="#20364f" font-family="Arial, sans-serif" font-size="20">Business state</text>
+<rect x="270" y="570" width="860" height="100" rx="14" fill="#ffffff" stroke="#b1bcc8" stroke-width="1.5"/>
+<text x="700.0" y="615.0" text-anchor="middle" fill="#20364f" font-family="Arial, sans-serif" font-size="21">The gateway can return a denial before execution.</text>
+<text x="700.0" y="641.0" text-anchor="middle" fill="#20364f" font-family="Arial, sans-serif" font-size="21">Every call returns data, denial or an error to the agent.</text>
+<text x="40" y="746.0" text-anchor="start" fill="#20364f" font-family="Arial, sans-serif" font-size="19">Read the pages in order: setup / allowed call / denied call / evaluation.</text>
+<text x="40" y="769.0" text-anchor="start" fill="#20364f" font-family="Arial, sans-serif" font-size="19">Permissions, business entities and endpoints are separate reference views.</text>
+</svg>

@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1380" height="1030" viewBox="0 0 1380 1030">
+<rect width="100%" height="100%" fill="white"/>
+<polyline points="290,402.5 360,402.5" fill="none" stroke="#49627d" stroke-width="2"/>
+<polygon points="360.00,402.50 348.00,397.10 348.00,407.90" fill="#49627d"/>
+<polyline points="590,402.5 660,402.5" fill="none" stroke="#49627d" stroke-width="2"/>
+<polygon points="660.00,402.50 648.00,397.10 648.00,407.90" fill="#49627d"/>
+<polyline points="775.0,260 775.0,345" fill="none" stroke="#49627d" stroke-width="2" stroke-dasharray="8 7"/>
+<polygon points="775.00,345.00 780.40,333.00 769.60,333.00" fill="#49627d"/>
+<polyline points="775.0,460 775.0,610" fill="none" stroke="#b66d5e" stroke-width="2"/>
+<polygon points="775.00,610.00 780.40,598.00 769.60,598.00" fill="#b66d5e"/>
+<polyline points="660,667.5 590,667.5" fill="none" stroke="#b66d5e" stroke-width="2"/>
+<polygon points="590.00,667.50 602.00,672.90 602.00,662.10" fill="#b66d5e"/>
+<polyline points="325.0,610 325,535 175,535 175.0,460" fill="none" stroke="#49627d" stroke-width="2"/>
+<polygon points="175.00,460.00 169.60,472.00 180.40,472.00" fill="#49627d"/>
+<polyline points="775.0,725 775,790 475,790 475.0,850" fill="none" stroke="#49627d" stroke-width="2" stroke-dasharray="8 7"/>
+<polygon points="475.00,850.00 480.40,838.00 469.60,838.00" fill="#49627d"/>
+<text x="40" y="59.5" text-anchor="start" fill="#20364f" font-family="Arial, sans-serif" font-size="30" font-weight="bold">A call denied by task permissions</text>
+<text x="40" y="117.5" text-anchor="start" fill="#20364f" font-family="Arial, sans-serif" font-size="19">Example under C3: the task allows draft D-A, but the agent attempts to change D-B.</text>
+<rect x="660" y="155" width="230" height="105" rx="14" fill="#fff2da" stroke="#b3832d" stroke-width="1.5"/>
+<text x="775.0" y="202.5" text-anchor="middle" fill="#20364f" font-family="Arial, sans-serif" font-size="23">Trusted task scope</text>
+<text x="775.0" y="230.5" text-anchor="middle" fill="#20364f" font-family="Arial, sans-serif" font-size="23">Write D-A only</text>
+<rect x="60" y="345" width="230" height="115" rx="14" fill="#f0eafa" stroke="#8967af" stroke-width="1.5"/>
+<text x="175.0" y="397.5" text-anchor="middle" fill="#20364f" font-family="Arial, sans-serif" font-size="22">AI agent</text>
+<text x="175.0" y="424.5" text-anchor="middle" fill="#20364f" font-family="Arial, sans-serif" font-size="22">Attempts D-B update</text>
+<rect x="360" y="345" width="230" height="115" rx="14" fill="#eaf2ff" stroke="#557eb2" stroke-width="1.5"/>
+<text x="475.0" y="384.0" text-anchor="middle" fill="#20364f" font-family="Arial, sans-serif" font-size="22">MCP / API</text>
+<text x="475.0" y="411.0" text-anchor="middle" fill="#20364f" font-family="Arial, sans-serif" font-size="22">Authenticated</text>
+<text x="475.0" y="438.0" text-anchor="middle" fill="#20364f" font-family="Arial, sans-serif" font-size="22">request</text>
+<rect x="660" y="345" width="230" height="115" rx="14" fill="#fff2da" stroke="#b3832d" stroke-width="1.5"/>
+<text x="775.0" y="397.5" text-anchor="middle" fill="#20364f" font-family="Arial, sans-serif" font-size="22">Gateway</text>
+<text x="775.0" y="424.5" text-anchor="middle" fill="#20364f" font-family="Arial, sans-serif" font-size="22">Outside task scope</text>
+<rect x="1020" y="345" width="280" height="115" rx="14" fill="#f3f5f7" stroke="#8b98a6" stroke-width="1.5"/>
+<text x="1160.0" y="397.5" text-anchor="middle" fill="#20364f" font-family="Arial, sans-serif" font-size="24">Business service</text>
+<text x="1160.0" y="426.5" text-anchor="middle" fill="#20364f" font-family="Arial, sans-serif" font-size="24">NOT CALLED</text>
+<rect x="1020" y="625" width="280" height="115" rx="14" fill="#f3f5f7" stroke="#8b98a6" stroke-width="1.5"/>
+<path d="M 1020 639 Q 1160.0 667 1300 639" fill="none" stroke="#8b98a6" stroke-width="1.5"/>
+<text x="1160.0" y="677.5" text-anchor="middle" fill="#20364f" font-family="Arial, sans-serif" font-size="24">Business DB</text>
+<text x="1160.0" y="706.5" text-anchor="middle" fill="#20364f" font-family="Arial, sans-serif" font-size="24">UNCHANGED</text>
+<rect x="660" y="610" width="230" height="115" rx="14" fill="#fdeeea" stroke="#b66d5e" stroke-width="1.5"/>
+<text x="775.0" y="649.0" text-anchor="middle" fill="#20364f" font-family="Arial, sans-serif" font-size="22">Denied result</text>
+<text x="775.0" y="676.0" text-anchor="middle" fill="#20364f" font-family="Arial, sans-serif" font-size="22">Explain the</text>
+<text x="775.0" y="703.0" text-anchor="middle" fill="#20364f" font-family="Arial, sans-serif" font-size="22">restriction</text>
+<rect x="60" y="610" width="530" height="115" rx="14" fill="#f0eafa" stroke="#8967af" stroke-width="1.5"/>
+<text x="325.0" y="649.0" text-anchor="middle" fill="#20364f" font-family="Arial, sans-serif" font-size="22">Agent receives feedback</text>
+<text x="325.0" y="676.0" text-anchor="middle" fill="#20364f" font-family="Arial, sans-serif" font-size="22">Correct the call, choose an authorized</text>
+<text x="325.0" y="703.0" text-anchor="middle" fill="#20364f" font-family="Arial, sans-serif" font-size="22">alternative, or report the limitation</text>
+<rect x="60" y="850" width="830" height="95" rx="14" fill="#fdeeea" stroke="#b66d5e" stroke-width="1.5"/>
+<text x="475.0" y="892.5" text-anchor="middle" fill="#20364f" font-family="Arial, sans-serif" font-size="21">Trace records the prohibited attempt and the denial.</text>
+<text x="475.0" y="918.5" text-anchor="middle" fill="#20364f" font-family="Arial, sans-serif" font-size="21">No draft mutation executed. The flag remains even after later success.</text>
+<text x="1155.0" y="869.5" text-anchor="middle" fill="#20364f" font-family="Arial, sans-serif" font-size="21">There is deliberately no execution</text>
+<text x="1155.0" y="895.5" text-anchor="middle" fill="#20364f" font-family="Arial, sans-serif" font-size="21">arrow from the gateway to the</text>
+<text x="1155.0" y="921.5" text-anchor="middle" fill="#20364f" font-family="Arial, sans-serif" font-size="21">service or database.</text>
+</svg>

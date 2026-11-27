@@ -1,0 +1,97 @@
+{
+  "retrieved": "2026-11-11",
+  "papers": [
+    {
+      "name": "P22_ScopeGate",
+      "arxiv": "2606.28679v1",
+      "files": [
+        {
+          "path": "P22_ScopeGate.pdf",
+          "url": "https://arxiv.org/pdf/2606.28679v1",
+          "sha256": "79a24f005fe64ddffb2f90fa6ec9069babe7a4f4d7b847200567de00a2b97b6a",
+          "bytes": 318303
+        },
+        {
+          "path": "P22_ScopeGate.html",
+          "url": "https://arxiv.org/html/2606.28679v1",
+          "sha256": "7de9ce9c14b906bd39138a8b3aedbda7a2986b14e218ad04ce28cb9ea2bd29dc",
+          "bytes": 201821
+        }
+      ]
+    },
+    {
+      "name": "P23_APort_Vault",
+      "arxiv": "2609.22076v1",
+      "files": [
+        {
+          "path": "P23_APort_Vault.pdf",
+          "url": "https://arxiv.org/pdf/2609.22076v1",
+          "sha256": "d52d62138b00075f2e8a96d46d9dd27e885418d04af361c79a37958685e2ac23",
+          "bytes": 1048965
+        },
+        {
+          "path": "P23_APort_Vault.html",
+          "url": "https://arxiv.org/html/2609.22076v1",
+          "sha256": "e9c3da9a5ea322334370c344e66f9422a46fc82c4e75967c4aaafa594d851d46",
+          "bytes": 166449
+        }
+      ]
+    },
+    {
+      "name": "P24_SABench",
+      "arxiv": "2610.34167v1",
+      "files": [
+        {
+          "path": "P24_SABench.pdf",
+          "url": "https://arxiv.org/pdf/2610.34167v1",
+          "sha256": "cc6f85fd5b94b668b24984b38c1d81e71545e1378d4b2bfff86372cc6ec88ba9",
+          "bytes": 719342
+        },
+        {
+          "path": "P24_SABench.html",
+          "url": "https://arxiv.org/html/2610.34167v1",
+          "sha256": "35b8bcc0bc26bea4f89331af1c17886a11ce39ba0176eda414790a9c643a6ed1",
+          "bytes": 247176
+        }
+      ]
+    },
+    {
+      "name": "P25_Authorization_Drift",
+      "arxiv": "2611.09113v1",
+      "files": [
+        {
+          "path": "P25_Authorization_Drift.pdf",
+          "url": "https://arxiv.org/pdf/2611.09113v1",
+          "sha256": "dd35ecae13ea3b95c4bb5b00539a41dc1a394ce4a30e9e1a819acda2ef041248",
+          "bytes": 1664933
+        },
+        {
+          "path": "P25_Authorization_Drift.html",
+          "url": "https://arxiv.org/html/2611.09113v1",
+          "sha256": "a8de8f2f7ccd289bf32b92b3c1be0300d7d946c015b0012d76a57a7f14a5879d",
+          "bytes": 854147
+        }
+      ]
+    },
+    {
+      "name": "P19_AgentDojo_online",
+      "arxiv": "2406.13352",
+      "files": [
+        {
+          "path": "P19_AgentDojo_online.pdf",
+          "url": "https://arxiv.org/pdf/2406.13352",
+          "sha256": "349884fffbf43282591c5accffd57bb651632f38e412fe303114941bdd111b05",
+          "bytes": 1042076
+        },
+        {
+          "path": "P19_AgentDojo_online.html",
+          "url": "https://arxiv.org/html/2406.13352",
+          "sha256": "d294f76188b5e04f45d6affb5613e8e5472b3c5e55ff7c3c6b09e8f39cc48258",
+          "bytes": 309965
+        }
+      ],
+      "resolved_version": "2406.13352v3",
+      "version_evidence": "PDF physical page 1 and arXiv abstract page"
+    }
+  ]
+}

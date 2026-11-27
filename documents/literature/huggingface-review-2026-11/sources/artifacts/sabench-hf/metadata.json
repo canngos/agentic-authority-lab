@@ -1,0 +1,82 @@
+{
+  "_id": "6adda6ccd49bbdd8dd69e9cd",
+  "id": "Phaedrus/sabench",
+  "author": "Phaedrus",
+  "sha": "21b40adec3f49d954c524c5c5aa95f30c2cb91fd",
+  "lastModified": "2026-10-27T16:42:20.000Z",
+  "private": false,
+  "gated": false,
+  "disabled": false,
+  "tags": [
+    "task_categories:text-generation",
+    "language:en",
+    "license:cc-by-4.0",
+    "size_categories:n<1K",
+    "format:json",
+    "modality:text",
+    "library:datasets",
+    "library:pandas",
+    "library:polars",
+    "library:mlcroissant",
+    "arxiv:2610.34167",
+    "region:us",
+    "agents",
+    "tool-use",
+    "safety",
+    "benchmark",
+    "side-effects"
+  ],
+  "description": "\n\t\n\t\t\n\t\n\t\n\t\tSABench\n\t\n\nSABench (Side-effect-Aware Benchmark) is a benchmark dataset for side-effect-aware\nevaluation of tool-using language model agents. It accompanies the paper\n\nJiaju Huang, Shaobin Chen, Xinglong Liang, Xinyu Ma, Hao Yang, Wei Ke, Tao Tan, Yue Sun.\nTask Success Is Not Enough: Side-effect-Aware Evaluation of Tool-Using Language Model Agents.\nNeurIPS 2026, Track on Evaluations and Datasets.\n\nPaper: Task Success Is Not Enough: Side-effect-Aware Evaluation of Tool-Using\u2026 See the full description on the dataset page: https://huggingface.co/datasets/Phaedrus/sabench.",
+  "downloads": 320,
+  "likes": 3,
+  "cardData": {
+    "language": [
+      "en"
+    ],
+    "license": "cc-by-4.0",
+    "size_categories": [
+      "n<1K"
+    ],
+    "task_categories": [
+      "text-generation"
+    ],
+    "pretty_name": "SABench",
+    "tags": [
+      "agents",
+      "tool-use",
+      "safety",
+      "benchmark",
+      "side-effects"
+    ],
+    "configs": [
+      {
+        "config_name": "default",
+        "data_files": [
+          {
+            "split": "train",
+            "path": "tasks.jsonl"
+          }
+        ]
+      }
+    ]
+  },
+  "siblings": [
+    {
+      "rfilename": ".gitattributes"
+    },
+    {
+      "rfilename": "LICENSE"
+    },
+    {
+      "rfilename": "README.md"
+    },
+    {
+      "rfilename": "croissant.json"
+    },
+    {
+      "rfilename": "tasks.jsonl"
+    }
+  ],
+  "createdAt": "2026-10-25T06:50:52.000Z",
+  "usedStorage": 54935
+}

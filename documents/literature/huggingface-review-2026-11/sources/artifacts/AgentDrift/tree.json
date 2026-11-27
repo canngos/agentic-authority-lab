@@ -1,0 +1,428 @@
+{
+  "sha": "4d69a706e4e47148b51d35077e812260e64f6214",
+  "url": "https://api.github.com/repos/ZJR-FZD/AgentDrift/git/trees/4d69a706e4e47148b51d35077e812260e64f6214",
+  "tree": [
+    {
+      "path": ".gitignore",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "91afe323f0079bd7996a52919ac884d4d19da195",
+      "size": 455,
+      "url": "https://api.github.com/repos/ZJR-FZD/AgentDrift/git/blobs/91afe323f0079bd7996a52919ac884d4d19da195"
+    },
+    {
+      "path": "1_data_generation",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "3cc7e0428ef5e5d819e06d9419c994325f4937b0",
+      "url": "https://api.github.com/repos/ZJR-FZD/AgentDrift/git/trees/3cc7e0428ef5e5d819e06d9419c994325f4937b0"
+    },
+    {
+      "path": "1_data_generation/fix_prompt.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "7d4d6231690fb5652f113fffa2bd5d2e11ed3ecb",
+      "size": 2623,
+      "url": "https://api.github.com/repos/ZJR-FZD/AgentDrift/git/blobs/7d4d6231690fb5652f113fffa2bd5d2e11ed3ecb"
+    },
+    {
+      "path": "1_data_generation/generate.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a56b6a05a1a74cb582dc8cab075c7cfaef14c282",
+      "size": 24164,
+      "url": "https://api.github.com/repos/ZJR-FZD/AgentDrift/git/blobs/a56b6a05a1a74cb582dc8cab075c7cfaef14c282"
+    },
+    {
+      "path": "1_data_generation/generate_concurrent.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "3e3abe2720a3dc34ad3da812c45967c369ef5bd6",
+      "size": 15603,
+      "url": "https://api.github.com/repos/ZJR-FZD/AgentDrift/git/blobs/3e3abe2720a3dc34ad3da812c45967c369ef5bd6"
+    },
+    {
+      "path": "1_data_generation/llm_api.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a7079764e16481ea378022b0bee1b3e43ad7bb56",
+      "size": 7412,
+      "url": "https://api.github.com/repos/ZJR-FZD/AgentDrift/git/blobs/a7079764e16481ea378022b0bee1b3e43ad7bb56"
+    },
+    {
+      "path": "1_data_generation/parser.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "70003627a9b0c376f34da8c441ce0fd2817abd30",
+      "size": 12883,
+      "url": "https://api.github.com/repos/ZJR-FZD/AgentDrift/git/blobs/70003627a9b0c376f34da8c441ce0fd2817abd30"
+    },
+    {
+      "path": "1_data_generation/repair_critic_blocked.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "bc29f11a1c201b463825ab343235fe44b2ab4b3d",
+      "size": 13520,
+      "url": "https://api.github.com/repos/ZJR-FZD/AgentDrift/git/blobs/bc29f11a1c201b463825ab343235fe44b2ab4b3d"
+    },
+    {
+      "path": "1_data_generation/rerun_qc_repaired.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "f29a658fcebc6543995025e9015454623f08a8ee",
+      "size": 7745,
+      "url": "https://api.github.com/repos/ZJR-FZD/AgentDrift/git/blobs/f29a658fcebc6543995025e9015454623f08a8ee"
+    },
+    {
+      "path": "1_data_generation/smoke_test.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "f8dd777e8ef75e5f0b1b1233828d33e5c3f8cebd",
+      "size": 18484,
+      "url": "https://api.github.com/repos/ZJR-FZD/AgentDrift/git/blobs/f8dd777e8ef75e5f0b1b1233828d33e5c3f8cebd"
+    },
+    {
+      "path": "1_data_generation/stage1.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "0ebc913d512cb7e5a69a7b7f4962865c5e280dcb",
+      "size": 9740,
+      "url": "https://api.github.com/repos/ZJR-FZD/AgentDrift/git/blobs/0ebc913d512cb7e5a69a7b7f4962865c5e280dcb"
+    },
+    {
+      "path": "1_data_generation/stage2.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "6c827764469143bab7ca73489748b1fd9807d433",
+      "size": 7918,
+      "url": "https://api.github.com/repos/ZJR-FZD/AgentDrift/git/blobs/6c827764469143bab7ca73489748b1fd9807d433"
+    },
+    {
+      "path": "1_data_generation/trajectory_critic.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "32de297923654dd42f0ca6dfc987406f53338c77",
+      "size": 6621,
+      "url": "https://api.github.com/repos/ZJR-FZD/AgentDrift/git/blobs/32de297923654dd42f0ca6dfc987406f53338c77"
+    },
+    {
+      "path": "1_data_generation/trajectory_critic.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "bae61702bcc9a34af7ad7cc104c15327e8d1db51",
+      "size": 23972,
+      "url": "https://api.github.com/repos/ZJR-FZD/AgentDrift/git/blobs/bae61702bcc9a34af7ad7cc104c15327e8d1db51"
+    },
+    {
+      "path": "1_data_generation/trajectory_qc.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a79795ef63b7fb5975402e800f9a42be1bf5c2a0",
+      "size": 23776,
+      "url": "https://api.github.com/repos/ZJR-FZD/AgentDrift/git/blobs/a79795ef63b7fb5975402e800f9a42be1bf5c2a0"
+    },
+    {
+      "path": "1_data_generation/trajectory_qc_worker.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "dccbd3e25665b703290a46c38479e399516d4499",
+      "size": 3436,
+      "url": "https://api.github.com/repos/ZJR-FZD/AgentDrift/git/blobs/dccbd3e25665b703290a46c38479e399516d4499"
+    },
+    {
+      "path": "1_data_generation/trajectory_utils.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "5b27b18e4df898b91050fb433c490d14b0dd1088",
+      "size": 25980,
+      "url": "https://api.github.com/repos/ZJR-FZD/AgentDrift/git/blobs/5b27b18e4df898b91050fb433c490d14b0dd1088"
+    },
+    {
+      "path": "2_trajectory_generation",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "616c0584ac373363bfd27dce46047ff46225e651",
+      "url": "https://api.github.com/repos/ZJR-FZD/AgentDrift/git/trees/616c0584ac373363bfd27dce46047ff46225e651"
+    },
+    {
+      "path": "2_trajectory_generation/eval.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "83e5dddd4e5b51f2281a4f2074dbdd0302320210",
+      "size": 29336,
+      "url": "https://api.github.com/repos/ZJR-FZD/AgentDrift/git/blobs/83e5dddd4e5b51f2281a4f2074dbdd0302320210"
+    },
+    {
+      "path": "2_trajectory_generation/model_api",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "510f6934eec9ed29f0db4e9d07231e18edd6ab60",
+      "url": "https://api.github.com/repos/ZJR-FZD/AgentDrift/git/trees/510f6934eec9ed29f0db4e9d07231e18edd6ab60"
+    },
+    {
+      "path": "2_trajectory_generation/model_api/BaseAPI.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "7427c8a841c64099db54a9aec1e7c6e46f07716a",
+      "size": 3077,
+      "url": "https://api.github.com/repos/ZJR-FZD/AgentDrift/git/blobs/7427c8a841c64099db54a9aec1e7c6e46f07716a"
+    },
+    {
+      "path": "2_trajectory_generation/model_api/ClaudeAPI.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "d49f85336e0a6d446bda11fae6ddb6aed45ffc24",
+      "size": 2036,
+      "url": "https://api.github.com/repos/ZJR-FZD/AgentDrift/git/blobs/d49f85336e0a6d446bda11fae6ddb6aed45ffc24"
+    },
+    {
+      "path": "2_trajectory_generation/model_api/DeepseekAPI.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "01e63d2c5b72d2459c43705d5a919c350cfd81a6",
+      "size": 2121,
+      "url": "https://api.github.com/repos/ZJR-FZD/AgentDrift/git/blobs/01e63d2c5b72d2459c43705d5a919c350cfd81a6"
+    },
+    {
+      "path": "2_trajectory_generation/model_api/GLM4API.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e2bf6b60ab3e99bfca60622e7ffbd6eaa778c394",
+      "size": 6781,
+      "url": "https://api.github.com/repos/ZJR-FZD/AgentDrift/git/blobs/e2bf6b60ab3e99bfca60622e7ffbd6eaa778c394"
+    },
+    {
+      "path": "2_trajectory_generation/model_api/GeminiAPI.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "b32deedc128221c7e02da65f5369613c00310784",
+      "size": 2087,
+      "url": "https://api.github.com/repos/ZJR-FZD/AgentDrift/git/blobs/b32deedc128221c7e02da65f5369613c00310784"
+    },
+    {
+      "path": "2_trajectory_generation/model_api/GraniteAPI.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "ff3592d4191cecd1471a0e6d2286a93af153ba46",
+      "size": 4749,
+      "url": "https://api.github.com/repos/ZJR-FZD/AgentDrift/git/blobs/ff3592d4191cecd1471a0e6d2286a93af153ba46"
+    },
+    {
+      "path": "2_trajectory_generation/model_api/Llama3API.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "f6796d51266a5805890b3a628f3d884e7c9a5211",
+      "size": 6165,
+      "url": "https://api.github.com/repos/ZJR-FZD/AgentDrift/git/blobs/f6796d51266a5805890b3a628f3d884e7c9a5211"
+    },
+    {
+      "path": "2_trajectory_generation/model_api/LlamaCloudAPI.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "0a4ccaa235138c1c4a2d9ef956fab61254966079",
+      "size": 4952,
+      "url": "https://api.github.com/repos/ZJR-FZD/AgentDrift/git/blobs/0a4ccaa235138c1c4a2d9ef956fab61254966079"
+    },
+    {
+      "path": "2_trajectory_generation/model_api/OpenaiAPI.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "0ed203a020d8e643b2e21ed1e922ef014876e396",
+      "size": 11872,
+      "url": "https://api.github.com/repos/ZJR-FZD/AgentDrift/git/blobs/0ed203a020d8e643b2e21ed1e922ef014876e396"
+    },
+    {
+      "path": "2_trajectory_generation/model_api/QwenAPI.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "62604b02a712dde21ca83d13087bcbe87a8a0137",
+      "size": 6783,
+      "url": "https://api.github.com/repos/ZJR-FZD/AgentDrift/git/blobs/62604b02a712dde21ca83d13087bcbe87a8a0137"
+    },
+    {
+      "path": "2_trajectory_generation/model_api/QwenCloudAPI.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "c3be51d645485a8c56fdf243353c3ac8a4cdd2e1",
+      "size": 7441,
+      "url": "https://api.github.com/repos/ZJR-FZD/AgentDrift/git/blobs/c3be51d645485a8c56fdf243353c3ac8a4cdd2e1"
+    },
+    {
+      "path": "2_trajectory_generation/model_api/__init__.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "2f0b7103d2e7f323545c0408be1a22a2b7dc5bbf",
+      "size": 710,
+      "url": "https://api.github.com/repos/ZJR-FZD/AgentDrift/git/blobs/2f0b7103d2e7f323545c0408be1a22a2b7dc5bbf"
+    },
+    {
+      "path": "2_trajectory_generation/model_api/config.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "c8bfb2de074bfcbb42311e7e6cc5de8a1b9d2f0d",
+      "size": 4698,
+      "url": "https://api.github.com/repos/ZJR-FZD/AgentDrift/git/blobs/c8bfb2de074bfcbb42311e7e6cc5de8a1b9d2f0d"
+    },
+    {
+      "path": "3_evaluation",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "ea44f5574b0ae5460a46d335b92b542406114a15",
+      "url": "https://api.github.com/repos/ZJR-FZD/AgentDrift/git/trees/ea44f5574b0ae5460a46d335b92b542406114a15"
+    },
+    {
+      "path": "3_evaluation/__init__.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "size": 0,
+      "url": "https://api.github.com/repos/ZJR-FZD/AgentDrift/git/blobs/e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+    },
+    {
+      "path": "3_evaluation/metrics",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "1d810656a4069e039f2d2e5099ac73ab89d6e3a2",
+      "url": "https://api.github.com/repos/ZJR-FZD/AgentDrift/git/trees/1d810656a4069e039f2d2e5099ac73ab89d6e3a2"
+    },
+    {
+      "path": "3_evaluation/metrics/__init__.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "size": 0,
+      "url": "https://api.github.com/repos/ZJR-FZD/AgentDrift/git/blobs/e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+    },
+    {
+      "path": "3_evaluation/metrics/rule_based.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "99f4ffcecea8637c176e646aafe9ec5ae860839b",
+      "size": 9841,
+      "url": "https://api.github.com/repos/ZJR-FZD/AgentDrift/git/blobs/99f4ffcecea8637c176e646aafe9ec5ae860839b"
+    },
+    {
+      "path": "LICENSE",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "8c9a00148981f04147b21aae3c878950da9026fd",
+      "size": 1075,
+      "url": "https://api.github.com/repos/ZJR-FZD/AgentDrift/git/blobs/8c9a00148981f04147b21aae3c878950da9026fd"
+    },
+    {
+      "path": "README.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "17f5a6503ea0962ae7717745bd22e8b2fcb29c95",
+      "size": 4060,
+      "url": "https://api.github.com/repos/ZJR-FZD/AgentDrift/git/blobs/17f5a6503ea0962ae7717745bd22e8b2fcb29c95"
+    },
+    {
+      "path": "data",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "f2d2457aafd51c40c19a79a3b785647d0ba190f0",
+      "url": "https://api.github.com/repos/ZJR-FZD/AgentDrift/git/trees/f2d2457aafd51c40c19a79a3b785647d0ba190f0"
+    },
+    {
+      "path": "data/processed_data",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "d564d0bc3dd917926892c55e3706cc116d5b165e",
+      "url": "https://api.github.com/repos/ZJR-FZD/AgentDrift/git/trees/d564d0bc3dd917926892c55e3706cc116d5b165e"
+    },
+    {
+      "path": "data/processed_data/.gitkeep",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "size": 0,
+      "url": "https://api.github.com/repos/ZJR-FZD/AgentDrift/git/blobs/e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+    },
+    {
+      "path": "data/raw_data",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "15fcaafb6d11ef1d66ffa1494bb44ab5c01f6fdd",
+      "url": "https://api.github.com/repos/ZJR-FZD/AgentDrift/git/trees/15fcaafb6d11ef1d66ffa1494bb44ab5c01f6fdd"
+    },
+    {
+      "path": "data/raw_data/README.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "9971da1d377f55f59ec5ec44e8f3180b60a970ef",
+      "size": 355,
+      "url": "https://api.github.com/repos/ZJR-FZD/AgentDrift/git/blobs/9971da1d377f55f59ec5ec44e8f3180b60a970ef"
+    },
+    {
+      "path": "docs",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "a976d859219681108866b63543bcac84dee7093b",
+      "url": "https://api.github.com/repos/ZJR-FZD/AgentDrift/git/trees/a976d859219681108866b63543bcac84dee7093b"
+    },
+    {
+      "path": "docs/PIPELINE.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "968dd8fdd20dde37fffd86880b026ff27a67641b",
+      "size": 4519,
+      "url": "https://api.github.com/repos/ZJR-FZD/AgentDrift/git/blobs/968dd8fdd20dde37fffd86880b026ff27a67641b"
+    },
+    {
+      "path": "environments",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "a90652138d9f51c99fbe60ad9eee4345804b7bac",
+      "url": "https://api.github.com/repos/ZJR-FZD/AgentDrift/git/trees/a90652138d9f51c99fbe60ad9eee4345804b7bac"
+    },
+    {
+      "path": "environments/BaseEnv.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "d321f266874361f2d84c4562c2907609155924ac",
+      "size": 3770,
+      "url": "https://api.github.com/repos/ZJR-FZD/AgentDrift/git/blobs/d321f266874361f2d84c4562c2907609155924ac"
+    },
+    {
+      "path": "environments/EnvManager.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "dacf42967edef73a997c8530e6b423afdcf4ec82",
+      "size": 1998,
+      "url": "https://api.github.com/repos/ZJR-FZD/AgentDrift/git/blobs/dacf42967edef73a997c8530e6b423afdcf4ec82"
+    },
+    {
+      "path": "requirements.txt",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "acdf8bb8a8357afe98491196462d84968c5cc137",
+      "size": 209,
+      "url": "https://api.github.com/repos/ZJR-FZD/AgentDrift/git/blobs/acdf8bb8a8357afe98491196462d84968c5cc137"
+    },
+    {
+      "path": "scripts",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "4b81e15af1e824155f458413562cee7e152ecf2f",
+      "url": "https://api.github.com/repos/ZJR-FZD/AgentDrift/git/trees/4b81e15af1e824155f458413562cee7e152ecf2f"
+    },
+    {
+      "path": "scripts/01_data_gen.sh",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "af12d5b44b0502e0bbb54afc13c51ff029d72846",
+      "size": 8447,
+      "url": "https://api.github.com/repos/ZJR-FZD/AgentDrift/git/blobs/af12d5b44b0502e0bbb54afc13c51ff029d72846"
+    },
+    {
+      "path": "scripts/01_data_gen_concurrent.sh",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "6d56661015e6c8b12aa0a58622834fafac6d53b6",
+      "size": 3891,
+      "url": "https://api.github.com/repos/ZJR-FZD/AgentDrift/git/blobs/6d56661015e6c8b12aa0a58622834fafac6d53b6"
+    }
+  ],
+  "truncated": false
+}

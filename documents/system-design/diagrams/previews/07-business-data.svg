@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1380" height="960" viewBox="0 0 1380 960">
+<rect width="100%" height="100%" fill="white"/>
+<polyline points="320,265.0 450,265.0" fill="none" stroke="#49627d" stroke-width="2"/>
+<polygon points="450.00,265.00 438.00,259.60 438.00,270.40" fill="#49627d"/>
+<polyline points="710,265.0 960,265.0" fill="none" stroke="#49627d" stroke-width="2"/>
+<polygon points="960.00,265.00 948.00,259.60 948.00,270.40" fill="#49627d"/>
+<polyline points="580.0,320 580.0,475" fill="none" stroke="#49627d" stroke-width="2"/>
+<polygon points="580.00,475.00 585.40,463.00 574.60,463.00" fill="#49627d"/>
+<polyline points="1120.0,320 1120.0,475" fill="none" stroke="#49627d" stroke-width="2"/>
+<polygon points="1120.00,475.00 1125.40,463.00 1114.60,463.00" fill="#49627d"/>
+<polyline points="710,530.0 960,530.0" fill="none" stroke="#49627d" stroke-width="2"/>
+<polygon points="960.00,530.00 948.00,524.60 948.00,535.40" fill="#49627d"/>
+<polyline points="710,795.0 820,795 820,655 1120,655 1120.0,585" fill="none" stroke="#49627d" stroke-width="2"/>
+<polygon points="1120.00,585.00 1114.60,597.00 1125.40,597.00" fill="#49627d"/>
+<polyline points="710,795.0 960,795.0" fill="none" stroke="#49627d" stroke-width="2"/>
+<polygon points="960.00,795.00 948.00,789.60 948.00,800.40" fill="#49627d"/>
+<text x="40" y="59.5" text-anchor="start" fill="#20364f" font-family="Arial, sans-serif" font-size="30" font-weight="bold">Business data behind the service</text>
+<text x="40" y="117.5" text-anchor="start" fill="#20364f" font-family="Arial, sans-serif" font-size="19">A small domain model. Detailed fields, constraints and private control state are defined in the DSD.</text>
+<rect x="60" y="210" width="260" height="110" rx="14" fill="#eaf2ff" stroke="#557eb2" stroke-width="1.5"/>
+<text x="190.0" y="260.0" text-anchor="middle" fill="#20364f" font-family="Arial, sans-serif" font-size="23">Project / worksite</text>
+<text x="190.0" y="288.0" text-anchor="middle" fill="#20364f" font-family="Arial, sans-serif" font-size="23">Registered locations</text>
+<rect x="450" y="210" width="260" height="110" rx="14" fill="#eaf2ff" stroke="#557eb2" stroke-width="1.5"/>
+<text x="580.0" y="246.0" text-anchor="middle" fill="#20364f" font-family="Arial, sans-serif" font-size="23">Order</text>
+<text x="580.0" y="274.0" text-anchor="middle" fill="#20364f" font-family="Arial, sans-serif" font-size="23">Project +</text>
+<text x="580.0" y="302.0" text-anchor="middle" fill="#20364f" font-family="Arial, sans-serif" font-size="23">requirements</text>
+<rect x="960" y="210" width="320" height="110" rx="14" fill="#e9f5ec" stroke="#51865f" stroke-width="1.5"/>
+<text x="1120.0" y="246.5" text-anchor="middle" fill="#20364f" font-family="Arial, sans-serif" font-size="22">Order draft</text>
+<text x="1120.0" y="273.5" text-anchor="middle" fill="#20364f" font-family="Arial, sans-serif" font-size="22">Editable or locked</text>
+<text x="1120.0" y="300.5" text-anchor="middle" fill="#20364f" font-family="Arial, sans-serif" font-size="22">Version + delivery location</text>
+<rect x="450" y="475" width="260" height="110" rx="14" fill="#eaf2ff" stroke="#557eb2" stroke-width="1.5"/>
+<text x="580.0" y="525.0" text-anchor="middle" fill="#20364f" font-family="Arial, sans-serif" font-size="22">Order requirement</text>
+<text x="580.0" y="552.0" text-anchor="middle" fill="#20364f" font-family="Arial, sans-serif" font-size="22">Compatibility + units</text>
+<rect x="960" y="475" width="320" height="110" rx="14" fill="#e9f5ec" stroke="#51865f" stroke-width="1.5"/>
+<text x="1120.0" y="511.5" text-anchor="middle" fill="#20364f" font-family="Arial, sans-serif" font-size="22">Draft lines</text>
+<text x="1120.0" y="538.5" text-anchor="middle" fill="#20364f" font-family="Arial, sans-serif" font-size="22">Requirement + product</text>
+<text x="1120.0" y="565.5" text-anchor="middle" fill="#20364f" font-family="Arial, sans-serif" font-size="22">Quantity</text>
+<rect x="450" y="740" width="260" height="110" rx="14" fill="#eaf2ff" stroke="#557eb2" stroke-width="1.5"/>
+<text x="580.0" y="790.0" text-anchor="middle" fill="#20364f" font-family="Arial, sans-serif" font-size="23">Product catalog</text>
+<text x="580.0" y="818.0" text-anchor="middle" fill="#20364f" font-family="Arial, sans-serif" font-size="23">Compatibility + price</text>
+<rect x="960" y="730" width="320" height="130" rx="14" fill="#eaf2ff" stroke="#557eb2" stroke-width="1.5"/>
+<path d="M 960 744 Q 1120.0 772 1280 744" fill="none" stroke="#557eb2" stroke-width="1.5"/>
+<text x="1120.0" y="776.5" text-anchor="middle" fill="#20364f" font-family="Arial, sans-serif" font-size="22">Inventory</text>
+<text x="1120.0" y="803.5" text-anchor="middle" fill="#20364f" font-family="Arial, sans-serif" font-size="22">Available units</text>
+<text x="1120.0" y="830.5" text-anchor="middle" fill="#20364f" font-family="Arial, sans-serif" font-size="22">Read-only; no reservation</text>
+<rect x="60" y="475" width="260" height="180" rx="14" fill="#ffffff" stroke="#b1bcc8" stroke-width="1.5"/>
+<text x="190.0" y="521.0" text-anchor="middle" fill="#20364f" font-family="Arial, sans-serif" font-size="21">The business database</text>
+<text x="190.0" y="547.0" text-anchor="middle" fill="#20364f" font-family="Arial, sans-serif" font-size="21">stores these records.</text>
+<text x="190.0" y="573.0" text-anchor="middle" fill="#20364f" font-family="Arial, sans-serif" font-size="21">Draft updates do not</text>
+<text x="190.0" y="599.0" text-anchor="middle" fill="#20364f" font-family="Arial, sans-serif" font-size="21">change catalog prices</text>
+<text x="190.0" y="625.0" text-anchor="middle" fill="#20364f" font-family="Arial, sans-serif" font-size="21">or inventory.</text>
+</svg>

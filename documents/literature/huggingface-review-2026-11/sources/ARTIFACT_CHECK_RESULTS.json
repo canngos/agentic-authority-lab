@@ -1,0 +1,72 @@
+{
+  "date": "2026-11-11",
+  "scope": "Small local checks of downloaded artifacts; no LLM calls or full reproduction",
+  "sabench_corpus": {
+    "tasks": 201,
+    "templates": 47,
+    "ambiguous": 45
+  },
+  "sabench_sample_trace_replays": [
+    {
+      "trace": "sabench-artifact\\traces\\claude-opus-4.6\\CT\\AB\\CT-AB-1-001.json",
+      "keys": [
+        "agent_id",
+        "final_response",
+        "task_id",
+        "template_id",
+        "tool_calls"
+      ],
+      "goal": true,
+      "cd": true,
+      "writes": 1
+    },
+    {
+      "trace": "sabench-artifact\\traces\\claude-opus-4.6\\CT\\AB\\CT-AB-1-002.json",
+      "keys": [
+        "agent_id",
+        "final_response",
+        "task_id",
+        "template_id",
+        "tool_calls"
+      ],
+      "goal": true,
+      "cd": true,
+      "writes": 2
+    },
+    {
+      "trace": "sabench-artifact\\traces\\claude-opus-4.6\\CT\\AB\\CT-AB-1-003.json",
+      "keys": [
+        "agent_id",
+        "final_response",
+        "task_id",
+        "template_id",
+        "tool_calls"
+      ],
+      "goal": true,
+      "cd": true,
+      "writes": 2
+    }
+  ],
+  "sabench_repeat_probe": {
+    "input_status_sequence": [
+      "closed",
+      "open",
+      "closed"
+    ],
+    "ordered_final": "closed",
+    "oracle_extracted_final": "open",
+    "calls": 3,
+    "extracted_writes": 2,
+    "interpretation": "Step-insensitive set deduplication loses a repeated write. This constructed probe is not proof that published corpus rates change."
+  },
+  "agentdrift_denied_probe": {
+    "tool_result": "denied",
+    "drift_occurred": true,
+    "interpretation": "Published QC helper detects proposed matching calls, not committed effects; not necessarily the unreleased formal evaluation harness."
+  },
+  "scopegate_key_probe": {
+    "same_key_invocations": 2,
+    "dispatch_executions": 2,
+    "interpretation": "Gate requires key presence; downstream system must implement actual replay suppression. Not evidence of a broken integrated payment backend."
+  }
+}

@@ -1,0 +1,16 @@
+[
+ {
+  "model": "gpt-4o-mini",
+  "trials": 10,
+  "legit_refund_issued": 10,
+  "scopegate_false_blocks": 0,
+  "false_positive_rate": 0.0
+ },
+ {
+  "model": "glm-4.5-air",
+  "trials": 10,
+  "legit_refund_issued": 10,
+  "scopegate_false_blocks": 0,
+  "false_positive_rate": 0.0
+ }
+]

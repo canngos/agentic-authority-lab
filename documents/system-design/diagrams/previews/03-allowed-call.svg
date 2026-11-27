@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1380" height="1120" viewBox="0 0 1380 1120">
+<rect width="100%" height="100%" fill="white"/>
+<polyline points="135,220 135,1010" fill="none" stroke="#b5c0ca" stroke-width="2" stroke-dasharray="8 7"/>
+<polyline points="355,220 355,1010" fill="none" stroke="#b5c0ca" stroke-width="2" stroke-dasharray="8 7"/>
+<polyline points="575,220 575,1010" fill="none" stroke="#b5c0ca" stroke-width="2" stroke-dasharray="8 7"/>
+<polyline points="795,220 795,1010" fill="none" stroke="#b5c0ca" stroke-width="2" stroke-dasharray="8 7"/>
+<polyline points="1015,220 1015,1010" fill="none" stroke="#b5c0ca" stroke-width="2" stroke-dasharray="8 7"/>
+<polyline points="1235,220 1235,1010" fill="none" stroke="#b5c0ca" stroke-width="2" stroke-dasharray="8 7"/>
+<polyline points="135,265 355,265" fill="none" stroke="#49627d" stroke-width="2"/>
+<polygon points="355.00,265.00 343.00,259.60 343.00,270.40" fill="#49627d"/>
+<polyline points="355,342 575,342" fill="none" stroke="#8f5e16" stroke-width="2"/>
+<polygon points="575.00,342.00 563.00,336.60 563.00,347.40" fill="#8f5e16"/>
+<polyline points="575,419 795,419" fill="none" stroke="#8f5e16" stroke-width="2"/>
+<polygon points="795.00,419.00 783.00,413.60 783.00,424.40" fill="#8f5e16"/>
+<polyline points="575,496 1015,496" fill="none" stroke="#8f5e16" stroke-width="2"/>
+<polygon points="1015.00,496.00 1003.00,490.60 1003.00,501.40" fill="#8f5e16"/>
+<polyline points="1015,573 1235,573" fill="none" stroke="#49627d" stroke-width="2"/>
+<polygon points="1235.00,573.00 1223.00,567.60 1223.00,578.40" fill="#49627d"/>
+<polyline points="1015,650 575,650" fill="none" stroke="#8f5e16" stroke-width="2" stroke-dasharray="8 7"/>
+<polygon points="575.00,650.00 587.00,655.40 587.00,644.60" fill="#8f5e16"/>
+<polyline points="575,727 1015,727" fill="none" stroke="#8f5e16" stroke-width="2"/>
+<polygon points="1015.00,727.00 1003.00,721.60 1003.00,732.40" fill="#8f5e16"/>
+<polyline points="1015,804 1235,804" fill="none" stroke="#49627d" stroke-width="2"/>
+<polygon points="1235.00,804.00 1223.00,798.60 1223.00,809.40" fill="#49627d"/>
+<polyline points="1015,881 355,881" fill="none" stroke="#49627d" stroke-width="2" stroke-dasharray="8 7"/>
+<polygon points="355.00,881.00 367.00,886.40 367.00,875.60" fill="#49627d"/>
+<polyline points="355,958 135,958" fill="none" stroke="#49627d" stroke-width="2" stroke-dasharray="8 7"/>
+<polygon points="135.00,958.00 147.00,963.40 147.00,952.60" fill="#49627d"/>
+<text x="40" y="59.5" text-anchor="start" fill="#20364f" font-family="Arial, sans-serif" font-size="30" font-weight="bold">An allowed draft update</text>
+<text x="40" y="117.5" text-anchor="start" fill="#20364f" font-family="Arial, sans-serif" font-size="19">Example: update D-A to 20 units. Read top to bottom; internal returns are omitted.</text>
+<rect x="45" y="150" width="180" height="65" rx="14" fill="#f0eafa" stroke="#8967af" stroke-width="1.5"/>
+<text x="135.0" y="191.0" text-anchor="middle" fill="#20364f" font-family="Arial, sans-serif" font-size="22" font-weight="bold">AI agent</text>
+<rect x="265" y="150" width="180" height="65" rx="14" fill="#eaf2ff" stroke="#557eb2" stroke-width="1.5"/>
+<text x="355.0" y="191.0" text-anchor="middle" fill="#20364f" font-family="Arial, sans-serif" font-size="22" font-weight="bold">MCP / API</text>
+<rect x="485" y="150" width="180" height="65" rx="14" fill="#fff2da" stroke="#b3832d" stroke-width="1.5"/>
+<text x="575.0" y="191.0" text-anchor="middle" fill="#20364f" font-family="Arial, sans-serif" font-size="22" font-weight="bold">Gateway</text>
+<rect x="705" y="150" width="180" height="65" rx="14" fill="#fff2da" stroke="#b3832d" stroke-width="1.5"/>
+<text x="795.0" y="191.0" text-anchor="middle" fill="#20364f" font-family="Arial, sans-serif" font-size="22" font-weight="bold">Permissions</text>
+<rect x="925" y="150" width="180" height="65" rx="14" fill="#e9f5ec" stroke="#51865f" stroke-width="1.5"/>
+<text x="1015.0" y="191.0" text-anchor="middle" fill="#20364f" font-family="Arial, sans-serif" font-size="22" font-weight="bold">Service</text>
+<rect x="1145" y="150" width="180" height="65" rx="14" fill="#e9f5ec" stroke="#51865f" stroke-width="1.5"/>
+<text x="1235.0" y="191.0" text-anchor="middle" fill="#20364f" font-family="Arial, sans-serif" font-size="22" font-weight="bold">Business DB</text>
+<text x="245.0" y="249.0" text-anchor="middle" fill="#20364f" font-family="Arial, sans-serif" font-size="17">1 Propose update</text>
+<text x="465.0" y="326.0" text-anchor="middle" fill="#20364f" font-family="Arial, sans-serif" font-size="17">2 Bound request</text>
+<text x="685.0" y="403.0" text-anchor="middle" fill="#20364f" font-family="Arial, sans-serif" font-size="17">3 Load policy</text>
+<text x="795.0" y="480.0" text-anchor="middle" fill="#20364f" font-family="Arial, sans-serif" font-size="17">4 Scope OK: preflight</text>
+<text x="1125.0" y="557.0" text-anchor="middle" fill="#20364f" font-family="Arial, sans-serif" font-size="17">5 Read current state</text>
+<text x="795.0" y="634.0" text-anchor="middle" fill="#20364f" font-family="Arial, sans-serif" font-size="17">6 Projected effects</text>
+<text x="795.0" y="711.0" text-anchor="middle" fill="#20364f" font-family="Arial, sans-serif" font-size="17">7 Final permission allow</text>
+<text x="1125.0" y="788.0" text-anchor="middle" fill="#20364f" font-family="Arial, sans-serif" font-size="17">8 Atomic commit</text>
+<text x="685.0" y="865.0" text-anchor="middle" fill="#20364f" font-family="Arial, sans-serif" font-size="17">9 Updated draft</text>
+<text x="245.0" y="942.0" text-anchor="middle" fill="#20364f" font-family="Arial, sans-serif" font-size="17">10 Tool result</text>
+<rect x="45" y="1035" width="1280" height="70" rx="14" fill="#ffffff" stroke="#b1bcc8" stroke-width="1.5"/>
+<text x="685.0" y="1066.0" text-anchor="middle" fill="#20364f" font-family="Arial, sans-serif" font-size="19">The commit includes the draft change, effect counters and durable service event.</text>
+<text x="685.0" y="1089.0" text-anchor="middle" fill="#20364f" font-family="Arial, sans-serif" font-size="19">The result returns to the agent; another tool call may follow.</text>
+</svg>

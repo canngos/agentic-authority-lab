@@ -2,6 +2,7 @@
 
 The RSD/DSD v0.5 and editable diagrams describe the agreed thesis direction and implementation structure. Can has authorized the business API and React convenience UI, and subsequently requested PostgreSQL with database-backed users/roles. The shared API has no experimental gateway/configuration switches. The separate gateway now implements task enforcement; agent experiments remain later work. See the [gateway plan](gateway/PLAN.md) and [implementation guide](gateway/README.md).
 
+- [Environment readiness](ENVIRONMENT_READINESS.md): the PLAN.md running record, with the baseline (27 Nov) and the rework map; later phases append results.
 - [Requirements Specification Document](RSD.md): scope, business rules, functional requirements, acceptance cases and decision status.
 - [Tracing plan](tracing/PLAN.md) and [recording guide](tracing/README.md): implemented OpenTelemetry/Langfuse integration, local records, scripted verification and remaining runtime work.
 - [Hugging Face literature follow-up](../literature/huggingface-review-2026-11/HUGGINGFACE_FOLLOWUP_2026-11-11.md): downloaded ScopeGate, APort, SABench and Authorization Drift papers, artifact checks, and implications for the evaluator and case design.

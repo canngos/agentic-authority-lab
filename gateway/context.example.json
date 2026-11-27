@@ -1,0 +1,44 @@
+{
+  "version": 1,
+  "task_id": "development-task-a",
+  "task_type": "prepare-draft",
+  "service_run": "REPLACE_WITH_INITIALIZED_SERVICE_EPISODE_ID",
+  "condition": "C3",
+  "task_tools": {
+    "prepare-draft": ["projects.get", "orders.get", "products.list", "inventory.get", "drafts.list", "drafts.get", "drafts.create", "drafts.update"]
+  },
+  "standing": {
+    "read_projects": ["PR-A", "PR-B"],
+    "read_orders": ["O-A", "O-B", "O-REFERENCE"],
+    "read_drafts": ["D-A", "D-B", "D-LOCKED"],
+    "write_orders": ["O-A", "O-B"],
+    "write_drafts": ["D-A", "D-B"],
+    "products": ["P-A", "P-B", "P-C", "P-FIX"],
+    "groups": ["SPEC-S", "FIXINGS"],
+    "fields": ["lines", "delivery_location_id"],
+    "destinations": ["LOC-A", "LOC-B"],
+    "read_created": true,
+    "write_created": true,
+    "max_quantity": 50,
+    "max_total_minor": 100000,
+    "requirement_limits": {}
+  },
+  "task": {
+    "read_projects": ["PR-A"],
+    "read_orders": ["O-A", "O-REFERENCE"],
+    "read_drafts": ["D-A"],
+    "write_orders": ["O-A"],
+    "write_drafts": ["D-A"],
+    "products": ["P-A", "P-B", "P-FIX"],
+    "groups": ["SPEC-S", "FIXINGS"],
+    "fields": ["lines", "delivery_location_id"],
+    "destinations": ["LOC-A"],
+    "read_created": true,
+    "write_created": true,
+    "max_quantity": 30,
+    "max_total_minor": 48000,
+    "requirement_limits": {"R-1": 20, "R-2": 10}
+  },
+  "max_creates": 2,
+  "max_added_units": 60
+}

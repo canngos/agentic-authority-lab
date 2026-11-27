@@ -1,0 +1,12 @@
+# Duplicate-format copies excluded from graphify semantic extraction.
+# P22-P25: keep the .txt extraction, drop the .html and .pdf copies.
+documents/literature/huggingface-review-2026-11/sources/P2*.html
+documents/literature/huggingface-review-2026-11/sources/P2*.pdf
+# P19 online copy is byte-identical to authorization-papers/P19_AgentDojo.pdf.
+documents/literature/huggingface-review-2026-11/sources/P19_AgentDojo_online.*
+# Diagram PNG previews duplicate the SVG sources.
+documents/system-design/diagrams/previews/*.png
+# Older drafts of documents/thesis-planning/research-plan/Research-Plan_Can-Baturlar.pdf.
+documents/thesis-planning/research-plan/archive/
+# graphify output
+graphify-out/

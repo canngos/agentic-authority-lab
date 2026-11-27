@@ -1,0 +1,17 @@
+# The API image now builds from the workspace root. Keep credentials and evidence out.
+**
+!requirements.txt
+!business-api/
+!business-api/Dockerfile
+!business-api/docker-entrypoint.py
+!business-api/business_api/
+!business-api/business_api/*.py
+!gateway/
+!gateway/authorization_gateway/
+!gateway/authorization_gateway/*.py
+!recording/
+!recording/experiment_recording/
+!recording/experiment_recording/*.py
+!shared/
+!shared/authority_common/
+!shared/authority_common/*.py

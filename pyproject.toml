@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "agentic-authority-lab"
+version = "0.1.0"
+description = "Business API, authorization gateway and experimental recording workspace"
+requires-python = ">=3.13"
+dynamic = ["dependencies"]
+
+[tool.setuptools]
+packages = ["business_api", "authorization_gateway", "experiment_recording", "authority_common"]
+
+[tool.setuptools.package-dir]
+business_api = "business-api/business_api"
+authorization_gateway = "gateway/authorization_gateway"
+experiment_recording = "recording/experiment_recording"
+authority_common = "shared/authority_common"
+
+[tool.setuptools.dynamic]
+dependencies = {file = ["requirements.txt"]}

@@ -1,0 +1,36 @@
+name: agentic-authority-lab
+
+services:
+  api:
+    build:
+      context: .
+      dockerfile: business-api/Dockerfile
+    environment:
+      DATABASE_URL: ${DATABASE_URL:?Set DATABASE_URL for the existing PostgreSQL database}
+      DATABASE_HOST: ${DATABASE_DOCKER_HOST:-host.docker.internal}
+      BUSINESS_API_SCHEMA: ${BUSINESS_API_SCHEMA:-authority_lab}
+    ports:
+      - "127.0.0.1:${API_PORT:-8081}:8000"
+    volumes:
+      - business-artifacts:/data
+    read_only: true
+    tmpfs:
+      - /tmp
+    restart: unless-stopped
+
+  ui:
+    build:
+      context: ./business-ui
+    ports:
+      - "127.0.0.1:${UI_PORT:-8080}:8080"
+    depends_on:
+      api:
+        condition: service_healthy
+        restart: true
+    read_only: true
+    tmpfs:
+      - /tmp
+    restart: unless-stopped
+
+volumes:
+  business-artifacts:
